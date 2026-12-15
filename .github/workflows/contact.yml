@@ -1,0 +1,47 @@
+name: Lembar kontak talent (foto per klip)
+
+on:
+  workflow_dispatch:
+    inputs:
+      MONTAGE_FOLDER_ID:
+        description: "ID folder Drive berisi montage_partNN_540p.mp4"
+        type: string
+        default: "1TkQPNUXWxfScdjFFd6R_OUxnYU-d2wgP"
+
+permissions:
+  contents: write
+
+jobs:
+  contact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang ffmpeg, Pillow, rclone
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install --quiet pillow
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+
+      - name: Ambil montage 540p
+        run: |
+          mkdir -p montage
+          rclone copy gdrive: montage --drive-root-folder-id "${{ inputs.MONTAGE_FOLDER_ID }}" --include "*_540p.mp4"
+          ls -la montage
+
+      - name: Buat lembar kontak
+        run: python scripts/contact_sheet.py montage output/kontak
+
+      - name: Commit hasil
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add output/kontak
+          git commit -m "Lembar kontak talent per klip" || echo "tidak ada perubahan"
+          git push
