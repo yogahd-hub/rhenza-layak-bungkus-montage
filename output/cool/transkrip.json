@@ -1,19 +1,4726 @@
 [
 {
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 0.5,
+"end": 2.32,
+"text": "Okay, just test one, okay?",
+"id": "Oke, hanya menguji satu, oke?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 2.38,
+"end": 5.3,
+"text": "Yes. Okay, so I'm gonna test this on me",
+"id": "Oke, jadi aku akan menguji ini pada saya"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 5.3,
+"end": 10.12,
+"text": "All right, and you're gonna walk backwards and see if you still smell it,",
+"id": "Baiklah, dan kau akan berjalan mundur dan melihat apakah kau masih menciumnya,"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 10.12,
+"end": 10.48,
+"text": "okay?",
+"id": "oke?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 14.22,
+"end": 16.06,
+"text": "Okay, and then",
+"id": "Oke, dan kemudian"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 19.0,
+"end": 21.44,
+"text": "I still feel it",
+"id": "Aku masih merasakannya"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 21.44,
+"end": 22.7,
+"text": "even here",
+"id": "bahkan di sini"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 22.7,
+"end": 23.96,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 24.74,
+"end": 25.38,
+"text": "Wow",
+"id": "Wow"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 25.38,
+"end": 30.04,
+"text": "It's impressive. That is the x-ray de-perfume magic.",
+"id": "Itu adalah sihir x-ray de-perfume."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 30.16,
+"end": 32.34,
+"text": "If a guy passes and like",
+"id": "Jika seorang pria melewati dan seperti"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 32.34,
+"end": 35.84,
+"text": "Would you, would you like, hmm, smells good?",
+"id": "Apakah Anda, apakah Anda ingin, hmm, bau yang baik?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 36.24,
+"end": 39.64,
+"text": "Of course, like, I mean, I was just there and I felt it and",
+"id": "Tentu saja, seperti, maksudku, aku hanya di sana dan aku merasakannya dan"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 39.64,
+"end": 41.54,
+"text": "like, I think if the guy",
+"id": "seperti, saya pikir jika orang itu"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 41.54,
+"end": 45.0,
+"text": "would pass through me and I feel the smell, I would immediately, you know,",
+"id": "akan melewatiku dan aku merasakan baunya, aku akan segera, kau tahu,"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 45.08,
+"end": 45.98,
+"text": "like turn around.",
+"id": "Seperti berbalik."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 46.28,
+"end": 47.26,
+"text": "Yeah? Yeah, yeah, yeah.",
+"id": "Yeah, yeah, yeah."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 47.36,
+"end": 49.94,
+"text": "You know, it's such a, like, classy taste.",
+"id": "Kau tahu, itu seperti, seperti, selera berkelas."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-01",
+"talent": "Angelika",
+"start": 50.58,
+"end": 53.04,
+"text": "I don't know, like, you just really want to follow it.",
+"id": "Aku tidak tahu, seperti, Anda hanya benar-benar ingin mengikutinya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 55.1,
+"end": 59.18,
+"text": "So I've got this new perfume called The Cool Man by Renzo and I'm",
+"id": "Jadi aku punya parfum baru yang disebut The Cool Man by Renzo dan aku"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 59.18,
+"end": 63.26,
+"text": "gonna spray it on me and let's see if you can smell it from",
+"id": "akan menyemprotkannya padaku dan mari kita lihat apakah kau bisa menciumnya dari"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 63.26,
+"end": 64.96,
+"text": "like 2 meters away.",
+"id": "2 meter jauhnya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 66.08,
+"end": 67.4,
+"text": "So try walking backwards.",
+"id": "Jadi cobalah berjalan mundur."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 68.6,
+"end": 71.06,
+"text": "There's no way I can smell this from this far.",
+"id": "Tidak mungkin aku bisa mencium ini dari jauh."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 71.16,
+"end": 71.64,
+"text": "What?",
+"id": "Apa?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 77.5,
+"end": 78.34,
+"text": "Oh my god.",
+"id": "Oh my god."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 78.36,
+"end": 79.54,
+"text": "How is that possible?",
+"id": "Bagaimana mungkin?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 80.72,
+"end": 83.28,
+"text": "I can still smell it and there's a wind blowing.",
+"id": "Aku masih bisa mencium baunya dan ada angin bertiup."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 83.74,
+"end": 84.9,
+"text": "That's insane.",
+"id": "Itu gila."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 84.9,
+"end": 85.9,
+"text": "What?",
+"id": "Apa?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 86.84,
+"end": 87.82,
+"text": "Here, have a bag.",
+"id": "Di sini, memiliki tas."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 88.36,
+"end": 91.78,
+"text": "Yeah, it's called Extrate the Perfume by Renza.",
+"id": "Ya, itu disebut Extrate yang Parfum oleh Renza."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 93.14,
+"end": 97.05,
+"text": "And yeah, what's your first thought if a guy passed by you?",
+"id": "Dan ya, apa pikiran pertama Anda jika seorang pria lewat oleh Anda?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 98.48,
+"end": 101.2,
+"text": "Honestly, I think I'd give them a double take.",
+"id": "Jujur, aku pikir aku akan memberi mereka take ganda."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 101.34,
+"end": 102.72,
+"text": "It smells super fresh.",
+"id": "Baunya sangat segar."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 102.98,
+"end": 105.2,
+"text": "It's like this background right here.",
+"id": "Ini seperti latar belakang ini di sini."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 105.34,
+"end": 106.66,
+"text": "It's like the ocean breeze.",
+"id": "Ini seperti angin laut."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 106.94,
+"end": 107.86,
+"text": "I love it.",
+"id": "Aku menyukainya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-02",
+"talent": "Caro",
+"start": 108.4,
+"end": 108.8,
+"text": "Green flag.",
+"id": "Bendera hijau."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 111.98,
+"end": 116.32,
+"text": "So I've got this new perfume with me, and I'm gonna spray it on",
+"id": "Jadi aku punya parfum baru ini dengan saya, dan aku akan menyemprotkannya di"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 116.32,
+"end": 117.96,
+"text": "me. It's a test.",
+"id": "Ini ujian."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 118.48,
+"end": 120.08,
+"text": "So if I spray it on me",
+"id": "Jadi jika saya menyemprotkannya pada saya"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 135.86,
+"end": 136.92,
+"text": "What's your thoughts?",
+"id": "Apa yang kau pikirkan?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 137.26,
+"end": 139.68,
+"text": "I think it smells, it smells good.",
+"id": "Aku rasa baunya, baunya enak."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 139.68,
+"end": 141.14,
+"text": "It smells fresh, super fresh.",
+"id": "Baunya segar, sangat segar."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 141.8,
+"end": 142.1,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 142.48,
+"end": 145.98,
+"text": "it's the cool, cool man from RENZA and",
+"id": "Itu keren, pria keren dari RENZA dan"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 147.14,
+"end": 149.1,
+"text": "I want you to walk backwards",
+"id": "Aku ingin kau berjalan mundur"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 149.1,
+"end": 153.38,
+"text": "Like two meters back and see if you can smell me.",
+"id": "Dua meter ke belakang dan lihat apa kau bisa mencium bauku."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 153.44,
+"end": 154.34,
+"text": "Okay. Yeah",
+"id": "Baiklah."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 154.34,
+"end": 155.38,
+"text": "Do I take the mic?",
+"id": "Apakah saya mengambil mic?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 155.52,
+"end": 155.86,
+"text": "Yes.",
+"id": "Ya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 156.2,
+"end": 156.76,
+"text": "Okay.",
+"id": "Oke."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 161.7,
+"end": 163.66,
+"text": "I still smell you from the distance.",
+"id": "Aku masih mencium baumu dari kejauhan."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 163.86,
+"end": 164.38,
+"text": "What?",
+"id": "Apa?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 164.92,
+"end": 165.92,
+"text": "What is in this?",
+"id": "Apa yang ada di dalam ini?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 165.96,
+"end": 166.84,
+"text": "That's insane.",
+"id": "Itu gila."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 167.2,
+"end": 168.22,
+"text": "Oh my god.",
+"id": "Oh my god."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 168.62,
+"end": 168.92,
+"text": "Yeah.",
+"id": "Ya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 170.2,
+"end": 172.7,
+"text": "So this is the Cool Man by Renza.",
+"id": "Jadi ini adalah Cool Man oleh Renza."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 173.86,
+"end": 176.6,
+"text": "And yeah, what is your first thought if someone passed?",
+"id": "Dan ya, apa pikiran pertamamu jika seseorang meninggal?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 177.02,
+"end": 178.46,
+"text": "Like a guy passed you?",
+"id": "Seperti seorang pria melewatimu?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 178.78,
+"end": 181.88,
+"text": "Honestly, I think that I'd give them a double take.",
+"id": "Jujur, kurasa aku akan memberi mereka kesempatan ganda."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 182.16,
+"end": 186.08,
+"text": "It smells like, it smells like this background right now, like an ocean breeze.",
+"id": "Baunya seperti, baunya seperti latar belakang ini sekarang, seperti angin laut."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 186.08,
+"end": 186.56,
+"text": "Mm-hmm.",
+"id": "Mm-hmm."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 186.56,
+"end": 187.24,
+"text": "Mm-hmm.",
+"id": "Mm-hmm."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-03",
+"talent": "Caro",
+"start": 187.48,
+"end": 187.8,
+"text": "That's it.",
+"id": "Itu saja."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 190.32,
+"end": 194.82,
+"text": "All right, Juliet, I'm gonna spray this on me and I want you to",
+"id": "Baiklah, Juliet, aku akan menyemprotkan ini pada saya dan saya ingin Anda"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 194.82,
+"end": 197.48,
+"text": "walk backwards until you cannot smell it anymore",
+"id": "berjalan mundur sampai Anda tidak dapat mencium baunya lagi"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 197.48,
+"end": 198.94,
+"text": "Yeah deals.",
+"id": "Yeah deals."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 201.59,
+"end": 202.77,
+"text": "All right.",
+"id": "Baiklah."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 205.87,
+"end": 207.29,
+"text": "I still smell it",
+"id": "Aku masih menciumnya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 208.75,
+"end": 209.35,
+"text": "Still",
+"id": "Masih"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 210.75,
+"end": 213.01,
+"text": "Now no, no how it's crazy.",
+"id": "Sekarang tidak, tidak bagaimana itu gila."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 213.01,
+"end": 214.63,
+"text": "How can I smell it from that for?",
+"id": "Bagaimana aku bisa mencium baunya dari itu?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 219.25,
+"end": 220.45,
+"text": "That's called",
+"id": "Itu disebut"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 220.45,
+"end": 222.15,
+"text": "Extract the perfume magic.",
+"id": "Ekstrak sihir parfum."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 222.71,
+"end": 226.97,
+"text": "If a guy walks past by you with this smell, what's your first thought?",
+"id": "Jika seorang pria melewatimu dengan bau ini, apa pikiran pertamamu?"
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 228.17,
+"end": 228.89,
+"text": "It smells so good.",
+"id": "Baunya enak sekali."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 228.97,
+"end": 230.17,
+"text": "I would love it for sure.",
+"id": "Aku pasti akan menyukainya."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 230.47,
+"end": 232.19,
+"text": "For sure. I would love it too.",
+"id": "Tentu saja, aku akan menyukainya juga."
+},
+{
+"group": "Q01_Mundur",
+"key": "Q01-04",
+"talent": "Julia",
+"start": 232.55,
+"end": 233.19,
+"text": "Thank you.",
+"id": "Terima kasih."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 2.4,
+"end": 7.44,
+"text": "Okay, what's the bare minimum for a guy to ask you out?",
+"id": "Oke, apa minimal bagi seorang pria untuk meminta Anda keluar?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 9.04,
+"end": 9.58,
+"text": "Okay",
+"id": "Oke"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 10.12,
+"end": 13.16,
+"text": "like you know first come appearance of course and",
+"id": "Seperti Anda tahu pertama datang penampilan tentu saja dan"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 14.3,
+"end": 18.64,
+"text": "In Bali like it's very important for me to guy take like some care",
+"id": "Di Bali seperti itu sangat penting bagi saya untuk pria mengambil seperti beberapa perawatan"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 18.64,
+"end": 20.06,
+"text": "about his appearance not too much",
+"id": "tentang penampilannya tidak terlalu banyak"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 20.06,
+"end": 23.86,
+"text": "But at least like just take care of the nails of hair",
+"id": "Tapi setidaknya seperti hanya merawat kuku rambut"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 24.4,
+"end": 26.62,
+"text": "Smell good very very important for me.",
+"id": "Baunya sangat penting bagiku."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 26.62,
+"end": 32.38,
+"text": "Yeah. Okay. Yeah, do you think like just showering is enough for guys here?",
+"id": "Ya, menurutmu mandi saja sudah cukup untuk pria di sini?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 32.4,
+"end": 37.46,
+"text": "of course no come on yeah like if you go to take shower after",
+"id": "tentu saja tidak ayolah yeah seperti jika Anda pergi untuk mengambil mandi setelah"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 37.46,
+"end": 38.16,
+"text": "10 minutes you're",
+"id": "10 menit Anda"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 38.16,
+"end": 44.12,
+"text": "getting sweaty like of course not yeah okay tell me if a guy smells",
+"id": "berkeringat seperti tentu saja tidak yeah oke katakan padaku jika seorang pria bau"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 44.12,
+"end": 45.6,
+"text": "like this",
+"id": "seperti ini"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 45.6,
+"end": 53.44,
+"text": "what's his rating what's his minimum rating honestly I",
+"id": "Berapa peringkatnya? Berapa peringkat minimumnya? Jujur, aku.."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 53.44,
+"end": 55.56,
+"text": "like it yeah like",
+"id": "suka yeah seperti"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 55.56,
+"end": 61.54,
+"text": "this guy would go to the top immediately yeah 100 out of 10 you",
+"id": "Orang ini akan pergi ke puncak segera ya 100 dari 10 Anda"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-01",
+"talent": "Angelika",
+"start": 61.54,
+"end": 64.36,
+"text": "have to figure out later, but to top for sure, yeah!",
+"id": "harus mencari tahu nanti, tapi ke atas pasti, ya!"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 66.61,
+"end": 71.01,
+"text": "What's like the bare minimum for a guy to even like ask you out",
+"id": "Apa yang seperti minimum telanjang bagi seorang pria untuk bahkan seperti meminta Anda keluar"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 71.01,
+"end": 72.77,
+"text": "the bare minimum?",
+"id": "minimal?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 73.81,
+"end": 75.21,
+"text": "Hygiene a hundred percent.",
+"id": "Higiene seratus persen."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 75.21,
+"end": 78.69,
+"text": "You gotta be clean at least it's the bare minimum",
+"id": "Anda harus bersih setidaknya itu adalah minimum telanjang"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 78.69,
+"end": 82.23,
+"text": "Yeah, most guys think like a quick shower is gonna fix it.",
+"id": "Ya, kebanyakan orang berpikir seperti mandi singkat akan memperbaikinya."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 82.23,
+"end": 83.05,
+"text": "You think it's enough",
+"id": "Kau pikir itu sudah cukup"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 83.79,
+"end": 85.91,
+"text": "No, it's not just about showering",
+"id": "Tidak, ini bukan hanya tentang mandi"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 85.91,
+"end": 90.29,
+"text": "I mean look at we're in Bali if you walk outside five minutes you",
+"id": "Maksudku lihat kita di Bali jika Anda berjalan di luar lima menit Anda"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 90.29,
+"end": 91.55,
+"text": "sweat it all off immediately",
+"id": "keringat itu semua segera"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 91.55,
+"end": 93.05,
+"text": "Yeah, that's true.",
+"id": "Ya, itu benar."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 93.43,
+"end": 97.91,
+"text": "I'm gonna spray this on me and tell me, if he smells like this,",
+"id": "Aku akan menyemprotkan ini padaku dan katakan padaku, jika dia bau seperti ini,"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 98.19,
+"end": 98.77,
+"text": "what's his rating?",
+"id": "Apa peringkatnya?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 104.95,
+"end": 110.33,
+"text": "That is really giving like, super fresh, super minty, cold.",
+"id": "Yang benar-benar memberikan seperti, super segar, super mint, dingin."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 110.73,
+"end": 112.37,
+"text": "I give him a 10 out of 10.",
+"id": "Aku memberinya 10 dari 10."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-02",
+"talent": "Caro",
+"start": 112.95,
+"end": 114.79,
+"text": "Shower in this, that's the way to go.",
+"id": "Mandi dalam hal ini, itulah cara untuk pergi."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 116.86,
+"end": 119.34,
+"text": "All right, Juliet, let's be real.",
+"id": "Baiklah, Juliet, mari kita menjadi nyata."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 120.14,
+"end": 124.05,
+"text": "What is even bare minimum for a guy to even talk to you?",
+"id": "Apa yang bahkan minimal bagi seorang pria untuk berbicara dengan Anda?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 124.8,
+"end": 126.68,
+"text": "Smelling good is the bare minimum.",
+"id": "Bau yang baik adalah minimum telanjang."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 126.84,
+"end": 127.76,
+"text": "It's a bare minimum.",
+"id": "Ini minimal."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 127.8,
+"end": 128.4,
+"text": "Yeah, it is.",
+"id": "Ya, benar."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 128.54,
+"end": 129.12,
+"text": "It's smelling good.",
+"id": "Baunya enak."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 129.88,
+"end": 130.18,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 129.88,
+"end": 135.28,
+"text": "Well many guys think that quick shower is enough.",
+"id": "Nah banyak orang berpikir bahwa mandi cepat sudah cukup."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 135.74,
+"end": 136.22,
+"text": "Does it?",
+"id": "Benarkah?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 136.6,
+"end": 138.98,
+"text": "No, how can it be when it's like super humid here?",
+"id": "Tidak, bagaimana bisa ketika itu seperti super lembab di sini?"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 139.02,
+"end": 140.1,
+"text": "You sweat in 10 minutes.",
+"id": "Kau berkeringat dalam 10 menit."
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 140.34,
+"end": 142.46,
+"text": "I know it's so humid right now with the",
+"id": "Aku tahu itu sangat lembab sekarang dengan"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 142.46,
+"end": 143.24,
+"text": "weather like this",
+"id": "cuaca seperti ini"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 144.24,
+"end": 150.78,
+"text": "well if the guy smells like this does it survive",
+"id": "baik jika orang bau seperti ini tidak bertahan hidup"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 150.78,
+"end": 152.48,
+"text": "I think it would change",
+"id": "Saya pikir itu akan berubah"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 152.48,
+"end": 157.0,
+"text": "everything that's not so good I know in this weather is good isn't it",
+"id": "segala sesuatu yang tidak begitu baik Aku tahu dalam cuaca ini baik bukan"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 157.0,
+"end": 157.44,
+"text": "yeah it",
+"id": "yeah it"
+},
+{
+"group": "Q02_Bare_Minimum",
+"key": "Q02-03",
+"talent": "Julia",
+"start": 157.44,
+"end": 160.38,
+"text": "is so fresh I love it",
+"id": "begitu segar aku menyukainya"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 1.83,
+"end": 7.85,
+"text": "okay have you ever date an Indonesian man I did yeah what's",
+"id": "oke apakah Anda pernah berkencan dengan seorang pria Indonesia saya lakukan ya apa"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 7.85,
+"end": 8.69,
+"text": "like the best part",
+"id": "seperti bagian terbaik"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 8.69,
+"end": 14.39,
+"text": "of like dating them oh actually you know like in Bali it's so hot",
+"id": "seperti kencan mereka oh benar-benar Anda tahu seperti di Bali itu begitu panas"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 14.39,
+"end": 15.89,
+"text": "and it's",
+"id": "dan itu"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 15.89,
+"end": 20.89,
+"text": "pretty hard to like always be clean but damn like all the time you",
+"id": "cukup sulit untuk menyukai selalu bersih tapi sialan seperti sepanjang waktu Anda"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 20.89,
+"end": 21.83,
+"text": "smell so good",
+"id": "wangi sekali."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 21.83,
+"end": 26.57,
+"text": "yeah it's the hygiene yeah yes yes yes and it's crazy to be here",
+"id": "yeah it's the higiene yeah yes yes and it's crazy to be here"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 26.57,
+"end": 28.13,
+"text": "yeah yeah okay",
+"id": "yeah yeah okay"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 28.65,
+"end": 33.15,
+"text": "If like, Indonesian guys are like, smelling like this, what do you think?",
+"id": "Jika seperti, orang Indonesia seperti, berbau seperti ini, bagaimana menurutmu?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 36.22,
+"end": 41.02,
+"text": "Wow, you know, like it's funny, but I guess my ex, he used ice",
+"id": "Wow, kau tahu, seperti lucu, tapi saya kira mantan saya, ia menggunakan es"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 41.02,
+"end": 43.34,
+"text": "is the same or something like this, yeah.",
+"id": "adalah sama atau sesuatu seperti ini, ya."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 43.64,
+"end": 46.68,
+"text": "It's actually like what I like, you know, when you just sit on a",
+"id": "It's actually like what I like, you know, when you just sit on a"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 46.68,
+"end": 49.68,
+"text": "bridge, you're on a beach, enjoying the sun,",
+"id": "Bridge, Anda berada di pantai, menikmati matahari,"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 50.08,
+"end": 55.02,
+"text": "and you feel this like fresh taste, wow, that's amazing, that's actually, that's what",
+"id": "dan Anda merasa ini seperti rasa segar, wow, itu menakjubkan, itu sebenarnya, itulah yang"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 55.02,
+"end": 55.96,
+"text": "I love the most.",
+"id": "Aku paling suka."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-01",
+"talent": "Angelika",
+"start": 56.62,
+"end": 57.22,
+"text": "Fresh, clean.",
+"id": "Segar, bersih."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 59.04,
+"end": 62.2,
+"text": "Okay, have you ever dated an Indonesian man?",
+"id": "Oke, apa kau pernah berkencan dengan pria Indonesia?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 62.54,
+"end": 64.5,
+"text": "I did, I did, yeah.",
+"id": "Aku, aku, yeah."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 64.78,
+"end": 67.06,
+"text": "Okay, I'm gonna spit this on me.",
+"id": "Oke, aku akan meludah ini pada saya."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 67.32,
+"end": 71.28,
+"text": "Tell me, like, what's his vibe if he smells like this?",
+"id": "Katakan padaku, seperti, apa getarannya jika dia bau seperti ini?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 74.06,
+"end": 74.84,
+"text": "The vibe of a man?",
+"id": "Vibe seorang pria?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 75.04,
+"end": 77.6,
+"text": "Yeah, his vibe, you know, his aura.",
+"id": "Ya, getarannya, kau tahu, auranya."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 78.84,
+"end": 83.98,
+"text": "Yeah, like, I would say it's a guy who, you know, enjoys staying at",
+"id": "Ya, seperti, saya akan mengatakan itu adalah seorang pria yang, Anda tahu, menikmati tinggal di"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 83.98,
+"end": 84.58,
+"text": "the beach.",
+"id": "pantai."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 84.58,
+"end": 89.4,
+"text": "Like, he comes out, he sees the sun, he's like, wow, that's the life,",
+"id": "Seperti, dia keluar, dia melihat matahari, dia seperti, wow, itulah hidup,"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 89.5,
+"end": 90.1,
+"text": "yeah.",
+"id": "Ya."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 90.62,
+"end": 92.04,
+"text": "Would you date this type of man?",
+"id": "Maukah kau berkencan dengan pria seperti ini?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 93.58,
+"end": 95.54,
+"text": "I'd love my man to smell like this.",
+"id": "Aku ingin priaku bau seperti ini."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 95.82,
+"end": 99.04,
+"text": "Yeah, you know, like, it smells like very fresh.",
+"id": "Ya, kau tahu, seperti, baunya sangat segar."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 99.3,
+"end": 103.58,
+"text": "Very fresh and like in Bali, wow, you know, like the temperature is heating",
+"id": "Sangat segar dan seperti di Bali, wow, Anda tahu, seperti suhu panas"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-02",
+"talent": "Angelika",
+"start": 103.58,
+"end": 105.34,
+"text": "and you smell, wow, it's amazing.",
+"id": "dan kau bau, wow, itu menakjubkan."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 107.72,
+"end": 110.48,
+"text": "So have you ever dated an Indonesian guy?",
+"id": "Jadi kau pernah berkencan dengan pria Indonesia?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 112.04,
+"end": 113.94,
+"text": "Actually, yes, my ex is Indonesian.",
+"id": "Sebenarnya, ya, mantan saya Indonesia."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 114.44,
+"end": 118.26,
+"text": "Oh, okay. What's like the best part of dating an Indonesian?",
+"id": "Apa bagian terbaik berkencan dengan orang Indonesia?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 119.16,
+"end": 123.14,
+"text": "Okay, I feel like this sounds weird, but it's the fact that they shower",
+"id": "Oke, saya merasa seperti ini terdengar aneh, tapi itu adalah fakta bahwa mereka mandi"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 123.14,
+"end": 124.16,
+"text": "all the time.",
+"id": "setiap saat."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 124.4,
+"end": 125.7,
+"text": "Their hygiene is so good",
+"id": "Kebersihan mereka begitu baik"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 125.7,
+"end": 127.26,
+"text": "And they always smell fresh.",
+"id": "Dan mereka selalu bau segar."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 127.7,
+"end": 129.24,
+"text": "For sure. Yeah, okay.",
+"id": "Ya, baiklah."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 129.26,
+"end": 131.06,
+"text": "I'm gonna spray this on me.",
+"id": "Akan kusemprotkan ini padaku."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 131.16,
+"end": 131.48,
+"text": "Tell me",
+"id": "Katakan padaku."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 131.48,
+"end": 134.76,
+"text": "Do you think like does this smell like Indonesian then?",
+"id": "Apakah Anda berpikir seperti tidak bau ini seperti Indonesia itu?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 138.92,
+"end": 145.04,
+"text": "Yes, it's like fresh out the shower vibes, very clean, very minty, even smells",
+"id": "Ya, itu seperti segar keluar getaran kamar mandi, sangat bersih, sangat mint, bahkan bau"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 145.04,
+"end": 145.76,
+"text": "like my ex.",
+"id": "seperti mantanku."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-03",
+"talent": "Caro",
+"start": 146.52,
+"end": 146.82,
+"text": "Okay.",
+"id": "Oke."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 150.66,
+"end": 154.18,
+"text": "Julia, did you date an Indonesian man before?",
+"id": "Julia, apakah Anda berkencan dengan seorang pria Indonesia sebelumnya?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 154.62,
+"end": 155.52,
+"text": "Yes, I did.",
+"id": "Ya, benar."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 156.06,
+"end": 156.48,
+"text": "You did?",
+"id": "Benarkah?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 156.62,
+"end": 157.3,
+"text": "I did.",
+"id": "Saya lakukan."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 158.14,
+"end": 160.48,
+"text": "What's the best part of dating them?",
+"id": "Apa bagian terbaik dari berkencan dengan mereka?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 161.04,
+"end": 166.12,
+"text": "They always look and smell clean and fresh, even when it's super hot outside,",
+"id": "Mereka selalu terlihat dan bau bersih dan segar, bahkan ketika itu super panas di luar,"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 166.3,
+"end": 167.28,
+"text": "I don't know how they do.",
+"id": "Aku tidak tahu bagaimana mereka melakukannya."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 168.38,
+"end": 169.68,
+"text": "Hmm, smelling fresh.",
+"id": "Hmm, bau segar."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 170.08,
+"end": 171.76,
+"text": "Does it smell like this?",
+"id": "Apakah bau seperti ini?"
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 174.72,
+"end": 175.48,
+"text": "Yes, exactly.",
+"id": "Ya, tepat sekali."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 176.08,
+"end": 176.64,
+"text": "Exactly.",
+"id": "Tepat."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 177.08,
+"end": 177.74,
+"text": "Exactly fresh.",
+"id": "Benar-benar segar."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 177.74,
+"end": 178.56,
+"text": "A lot of smell.",
+"id": "Banyak bau."
+},
+{
+"group": "Q03_Date_indonesian",
+"key": "Q03-04",
+"talent": "Julia",
+"start": 179.48,
+"end": 180.6,
+"text": "Let's go!",
+"id": "Ayo!"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 0.93,
+"end": 2.89,
+"text": "Okay, be honest.",
+"id": "Oke, jujurlah."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 3.39,
+"end": 7.87,
+"text": "Does your boyfriend, every time he goes out in this Bali heat, does he",
+"id": "Apakah pacar Anda, setiap kali dia pergi keluar dalam panas Bali, apakah dia"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 7.87,
+"end": 8.37,
+"text": "shower?",
+"id": "mandi?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 11.16,
+"end": 12.32,
+"text": "No. Come on.",
+"id": "Tidak, ayolah."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 12.76,
+"end": 14.18,
+"text": "Yeah. Okay.",
+"id": "Baiklah."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 15.06,
+"end": 19.48,
+"text": "Okay, okay. I want you to smell this and tell me.",
+"id": "Aku ingin kau mencium ini dan katakan padaku."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 20.18,
+"end": 21.44,
+"text": "Do you think it's gonna fix him?",
+"id": "Apakah Anda pikir itu akan memperbaikinya?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 23.36,
+"end": 24.96,
+"text": "Oh my god, it smells so good.",
+"id": "Astaga, baunya enak sekali."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 25.08,
+"end": 25.38,
+"text": "Yeah?",
+"id": "Ya?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 26.08,
+"end": 27.02,
+"text": "Like, wow.",
+"id": "Seperti, wow."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 28.66,
+"end": 30.78,
+"text": "You know, actually, what I think, like,",
+"id": "Kau tahu, sebenarnya, apa yang saya pikirkan, seperti,"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 30.78,
+"end": 35.3,
+"text": "Because you know sometimes he's coming back home, and he's like",
+"id": "Karena kau tahu kadang-kadang dia datang kembali ke rumah, dan dia seperti"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 35.3,
+"end": 39.52,
+"text": "Too tired of the heat and everything and just like lay down",
+"id": "Terlalu lelah panas dan segala sesuatu dan hanya seperti berbaring"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 39.52,
+"end": 44.26,
+"text": "Yeah, like I was ready, and I do feel like this perfume like can",
+"id": "Ya, seperti aku sudah siap, dan aku merasa seperti parfum ini seperti bisa"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 44.26,
+"end": 45.24,
+"text": "help you to refresh",
+"id": "membantu Anda menyegarkan"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 45.73,
+"end": 49.46,
+"text": "Yo, I don't feel any like anything just just the cleanness.",
+"id": "Yo, aku tidak merasakan apa-apa hanya kebersihan."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-01",
+"talent": "Angelika",
+"start": 49.56,
+"end": 51.0,
+"text": "You know wow it's a cool",
+"id": "Kau tahu wow itu keren"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 53.19,
+"end": 55.63,
+"text": "Okay, honest question, right?",
+"id": "Oke, pertanyaan jujur, kan?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 56.15,
+"end": 59.57,
+"text": "Does your boyfriend always shower every time he goes out in this body heat?",
+"id": "Apakah pacarmu selalu mandi setiap kali dia keluar dalam panas tubuh ini?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 62.29,
+"end": 66.41,
+"text": "No, he doesn't sometimes he comes home and he's so lazy and he just",
+"id": "Tidak, dia tidak kadang-kadang dia pulang dan dia begitu malas dan dia hanya"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 66.41,
+"end": 68.07,
+"text": "lays on the bed and all his sweat",
+"id": "Berbaring di tempat tidur dan semua keringatnya"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 68.63,
+"end": 71.35,
+"text": "Why okay, I'm gonna spray this on you.",
+"id": "Mengapa baik-baik saja, aku akan menyemprot ini padamu."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 71.37,
+"end": 72.03,
+"text": "Give me your hand.",
+"id": "Ulurkan tanganmu."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 72.29,
+"end": 74.29,
+"text": "Okay, tell me if",
+"id": "Oke, katakan padaku jika"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 74.29,
+"end": 75.99,
+"text": "This can fix him",
+"id": "Ini bisa menyembuhkannya."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 79.21,
+"end": 82.31,
+"text": "This smells like he just came out of a cold shower.",
+"id": "Baunya seperti dia baru saja keluar dari kamar mandi air dingin."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 82.39,
+"end": 82.75,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-02",
+"talent": "Caro",
+"start": 84.91,
+"end": 86.21,
+"text": "That's crazy!",
+"id": "Itu gila!"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 90.2,
+"end": 96.34,
+"text": "no Juliet I want you to be honest does your boyfriend always shower after",
+"id": "tidak Juliet aku ingin kau jujur apakah pacarmu selalu mandi setelah"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 96.34,
+"end": 97.0,
+"text": "he",
+"id": "he"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 97.0,
+"end": 102.24,
+"text": "went out no he doesn't sometimes he smells a little bit like he went",
+"id": "pergi keluar tidak dia tidak kadang-kadang dia bau sedikit seperti dia pergi"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 102.24,
+"end": 103.02,
+"text": "out and",
+"id": "keluar dan"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 103.02,
+"end": 109.38,
+"text": "actually didn't shower he doesn't okay now let's",
+"id": "sebenarnya tidak mandi dia tidak baik-baik saja sekarang mari kita"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 109.38,
+"end": 112.06,
+"text": "smell this do you think he",
+"id": "Kau pikir dia mencium bau ini?"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 112.06,
+"end": 117.76,
+"text": "can visit oh wow yeah for sure it would it would fix it",
+"id": "dapat mengunjungi oh wow ya pasti akan itu akan memperbaikinya"
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 117.76,
+"end": 118.38,
+"text": "We'll take this.",
+"id": "Kami akan mengambil ini."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 118.5,
+"end": 119.94,
+"text": "Yeah, I would forgive him.",
+"id": "Ya, aku akan memaafkannya."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 120.18,
+"end": 120.48,
+"text": "Forgive him.",
+"id": "Maafkan dia."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 120.46,
+"end": 121.32,
+"text": "Forgive him, for sure.",
+"id": "Maafkan dia, pastinya."
+},
+{
+"group": "Q04_Your_bf_shower",
+"key": "Q04-03",
+"talent": "Julia",
+"start": 121.64,
+"end": 122.06,
+"text": "Absolutely.",
+"id": "Tentu saja."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 1.62,
+"end": 5.2,
+"text": "Okay, so do you find Indonesian men attractive?",
+"id": "Oke, jadi apakah Anda menemukan orang Indonesia menarik?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 6.28,
+"end": 7.88,
+"text": "Yeah, I do, I do.",
+"id": "Ya, saya lakukan, saya lakukan."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 8.64,
+"end": 13.78,
+"text": "Okay, tell me if an Indonesian man like, smells like this,",
+"id": "Oke, katakan padaku jika orang Indonesia seperti, bau seperti ini,"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 15.0,
+"end": 15.8,
+"text": "what do you think?",
+"id": "Bagaimana menurutmu?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 16.64,
+"end": 19.12,
+"text": "Oh, you know, wait,",
+"id": "Oh, kau tahu, tunggu,"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 20.1,
+"end": 21.14,
+"text": "it smells so good.",
+"id": "Baunya enak sekali."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 21.22,
+"end": 21.52,
+"text": "Yeah?",
+"id": "Ya?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 21.64,
+"end": 26.16,
+"text": "Like, you know, I feel if it's a balichit, it's really important to smell",
+"id": "Seperti, Anda tahu, saya merasa jika itu adalah balichit, itu benar-benar penting untuk mencium"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 26.16,
+"end": 28.66,
+"text": "good, and they smell like so fresh.",
+"id": "Baik, dan mereka bau seperti begitu segar."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 30.34,
+"end": 33.04,
+"text": "I'd love to feel the taste from men.",
+"id": "Aku akan senang untuk merasakan rasa dari laki-laki."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 33.22,
+"end": 37.0,
+"text": "Would you date this type of Indonesian man who smells like this?",
+"id": "Maukah kau berkencan dengan pria Indonesia yang bau seperti ini?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 37.0,
+"end": 37.96,
+"text": "Yeah, of course.",
+"id": "Ya, tentu saja."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-01",
+"talent": "Angelika",
+"start": 38.06,
+"end": 39.54,
+"text": "I'd love my man to smell like this.",
+"id": "Aku ingin priaku bau seperti ini."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 42.63,
+"end": 46.25,
+"text": "So Pearl, what do you think of Indonesian men?",
+"id": "Jadi Pearl, apa pendapatmu tentang orang Indonesia?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 46.31,
+"end": 47.25,
+"text": "Do you find them attractive?",
+"id": "Apakah Anda menemukan mereka menarik?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 48.07,
+"end": 51.23,
+"text": "Well, I lived in Bali for the last three years, so I think that",
+"id": "Yah, aku tinggal di Bali selama tiga tahun terakhir, jadi saya berpikir bahwa"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 51.23,
+"end": 53.07,
+"text": "speaks for itself, but yeah,",
+"id": "berbicara untuk dirinya sendiri, tapi ya,"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 53.15,
+"end": 55.97,
+"text": "Indonesian men are super laid back and they're so kind,",
+"id": "Orang-orang Indonesia yang super meletakkan kembali dan mereka begitu baik,"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 56.89,
+"end": 57.77,
+"text": "so the answer's yes.",
+"id": "Jadi jawabannya ya."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 58.07,
+"end": 58.37,
+"text": "Yeah?",
+"id": "Ya?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 58.65,
+"end": 60.29,
+"text": "Okay, that's cool, that's cool.",
+"id": "Oke, itu keren, itu keren."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 61.45,
+"end": 67.45,
+"text": "So if an Indonesian guy uses this perfume, what do you think his vibe",
+"id": "Jadi jika seorang Indonesia menggunakan parfum ini, apa yang Anda pikirkan getarannya"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 67.45,
+"end": 67.79,
+"text": "is?",
+"id": "ls?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 67.79,
+"end": 68.09,
+"text": "know.",
+"id": "tahu."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 71.71,
+"end": 78.11,
+"text": "Oh definitely giving clean boy energy like clean relaxed sporty",
+"id": "Oh pasti memberikan energi anak bersih seperti olahraga santai bersih"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 78.11,
+"end": 78.71,
+"text": "even.",
+"id": "Bahkan."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 79.85,
+"end": 80.87,
+"text": "Yeah I think people",
+"id": "Ya saya pikir orang"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 80.87,
+"end": 84.65,
+"text": "would wear this use this perfume to the gym you know or like to",
+"id": "akan memakai parfum ini untuk gym Anda tahu atau suka"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 84.65,
+"end": 86.17,
+"text": "the beach. Yeah yeah I can see",
+"id": "Ya, ya, aku bisa melihat."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 86.17,
+"end": 87.79,
+"text": "that as a little gym refresh.",
+"id": "itu sebagai penyegaran gym kecil."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 88.95,
+"end": 93.69,
+"text": "Super fresh yeah so if an Indonesian guy uses this perfume",
+"id": "Super segar ya jadi jika seorang Indonesia menggunakan parfum ini"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 93.69,
+"end": 94.73,
+"text": "what do you think?",
+"id": "Bagaimana menurutmu?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 94.97,
+"end": 95.81,
+"text": "Would you date him?",
+"id": "Maukah kau berkencan dengannya?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 96.27,
+"end": 99.25,
+"text": "Yeah I'd date him go on I love that perfume I think",
+"id": "Ya, aku akan berkencan dengannya. Aku suka parfum itu."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-02",
+"talent": "Caro",
+"start": 99.25,
+"end": 100.53,
+"text": "I'll give you super good vibes.",
+"id": "Aku akan memberimu getaran yang sangat bagus."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 102.53,
+"end": 105.43,
+"text": "Do you find Indonesian men attractive?",
+"id": "Apakah Anda menemukan orang-orang Indonesia menarik?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 105.97,
+"end": 107.45,
+"text": "Yeah, I think they're really charming.",
+"id": "Ya, saya pikir mereka benar-benar menawan."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 109.23,
+"end": 111.85,
+"text": "If Indonesians smell like this,",
+"id": "Jika lndonesians bau seperti ini,"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 113.03,
+"end": 113.73,
+"text": "what is fire?",
+"id": "Apa itu api?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 117.78,
+"end": 122.18,
+"text": "It would say like fun tropical guy who loves to take care about himself.",
+"id": "Ini akan mengatakan seperti menyenangkan pria tropis yang mencintai untuk merawat dirinya sendiri."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 122.88,
+"end": 125.16,
+"text": "Well, will you date this type of man?",
+"id": "Maukah kau berkencan dengan pria seperti ini?"
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 125.54,
+"end": 126.44,
+"text": "Yeah, I think I would.",
+"id": "Ya, saya pikir saya akan."
+},
+{
+"group": "Q05_Find_indonesian_attractive",
+"key": "Q05-03",
+"talent": "Julia",
+"start": 127.14,
+"end": 128.44,
+"text": "Definitely, definitely, yes!",
+"id": "Pasti, pasti, ya!"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 4.61,
+"end": 10.67,
+"text": "Okay, tell me, look at this perfume and tell me how much you think",
+"id": "Oke, katakan padaku, lihat parfum ini dan katakan padaku berapa banyak yang Anda pikirkan"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 10.67,
+"end": 11.15,
+"text": "it costs.",
+"id": "biayanya."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 11.23,
+"end": 15.31,
+"text": "I'm gonna spray it on me too, so you have a guess, okay?",
+"id": "Aku juga akan menyemprotnya, jadi kau bisa menebaknya, oke?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 15.75,
+"end": 18.43,
+"text": "The smell, and like the look of the perfume.",
+"id": "Bau, dan seperti tampilan parfum."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 18.55,
+"end": 20.01,
+"text": "I'm surprised.",
+"id": "Aku terkejut."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 20.47,
+"end": 25.37,
+"text": "So yeah, in a place where I'm from, this type of perfume,",
+"id": "Jadi ya, di tempat di mana aku berasal, jenis parfum ini,"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 26.21,
+"end": 32.05,
+"text": "let's say 150 or 200 USD, or even more, you know like, yeah.",
+"id": "katakanlah 150 atau 200 USD, atau bahkan lebih, Anda tahu seperti, ya."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 32.05,
+"end": 36.59,
+"text": "Yeah, it's an Indonesian local brand and it's only around $18.",
+"id": "Ya, itu merek lokal Indonesia dan itu hanya sekitar $ 18."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 38.17,
+"end": 39.43,
+"text": "For this? $18?",
+"id": "Untuk ini?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 39.91,
+"end": 41.17,
+"text": "No way, you're kidding me.",
+"id": "Tidak mungkin, kau bercanda."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 41.17,
+"end": 42.47,
+"text": "For next traded from you.",
+"id": "Untuk diperdagangkan berikutnya dari Anda."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 43.27,
+"end": 45.45,
+"text": "Yo, we have to do impact to our countries.",
+"id": "Yo, kita harus melakukan dampak ke negara-negara kita."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 46.49,
+"end": 49.21,
+"text": "It's really like, the price should be more.",
+"id": "Ini benar-benar seperti, harga harus lebih."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-01",
+"talent": "Angelika",
+"start": 49.47,
+"end": 50.57,
+"text": "So good, so good.",
+"id": "Enak sekali."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 53.57,
+"end": 57.05,
+"text": "Okay, judging by the design of this perfume, how much do you think it",
+"id": "Oke, dilihat dari desain parfum ini, berapa banyak yang Anda pikir itu"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 57.05,
+"end": 57.77,
+"text": "costs in USD?",
+"id": "Biaya USD?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 57.97,
+"end": 61.19,
+"text": "I'm also gonna like, scrate on me, so have a judge, yeah?",
+"id": "Saya juga akan seperti, scrat pada saya, jadi memiliki hakim, ya?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 61.25,
+"end": 62.89,
+"text": "Yeah, let's do it.",
+"id": "Ya, mari kita lakukan."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 66.89,
+"end": 67.25,
+"text": "Wow,",
+"id": "Wow,"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 68.41,
+"end": 73.71,
+"text": "judging by just the design itself, I'd say like, I could see that at",
+"id": "dilihat dari desainnya saja, saya akan mengatakan seperti, saya dapat melihatnya di"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 73.71,
+"end": 74.17,
+"text": "Sephora.",
+"id": "Sephora."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 74.39,
+"end": 76.71,
+"text": "Like, high-end, high-end perfume,",
+"id": "Seperti, high-end, high-end parfum,"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 77.51,
+"end": 82.45,
+"text": "smells really rich, smells good, maybe like, I don't know, 120 USD?",
+"id": "Baunya benar-benar kaya, baunya enak, mungkin seperti, entahlah, 120 USD?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 83.17,
+"end": 85.07,
+"text": "It's actually a local brand.",
+"id": "Ini sebenarnya merek lokal."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 85.37,
+"end": 85.89,
+"text": "Yeah?",
+"id": "Ya?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 85.89,
+"end": 88.49,
+"text": "and it's only around like $18.",
+"id": "dan itu hanya sekitar seperti $ 18."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 89.51,
+"end": 90.55,
+"text": "You're joking. Yeah.",
+"id": "Kau bercanda."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 90.83,
+"end": 92.19,
+"text": "There's no way that's just $18.",
+"id": "Tidak mungkin itu hanya $18."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 92.83,
+"end": 93.51,
+"text": "It's an extra for $18.",
+"id": "Itu tambahan $18."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 93.51,
+"end": 95.49,
+"text": "What? Oh my god.",
+"id": "Ya Tuhan."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 95.67,
+"end": 96.79,
+"text": "An extra for $18?",
+"id": "Tambahan untuk $18?"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 96.85,
+"end": 99.25,
+"text": "Yeah. I have to get that for my boyfriend.",
+"id": "Ya, aku harus mengambilkannya untuk pacarku."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 99.65,
+"end": 100.27,
+"text": "What? Yeah, let's go.",
+"id": "Ya, mari kita pergi."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-02",
+"talent": "Caro",
+"start": 101.35,
+"end": 102.99,
+"text": "So good. Okay.",
+"id": "Bagus sekali."
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 104.71,
+"end": 110.87,
+"text": "okay Juliet if you see this perfume how much do you think it will",
+"id": "oke Juliet jika Anda melihat parfum ini berapa banyak yang Anda pikir akan"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 110.87,
+"end": 111.77,
+"text": "cost in your",
+"id": "biaya dalam Anda"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 111.77,
+"end": 115.75,
+"text": "seller it looks expensive it looks fancy would be at least like a hundred",
+"id": "menjual itu terlihat mahal itu terlihat mewah akan setidaknya seperti seratus"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 115.75,
+"end": 116.05,
+"text": "a",
+"id": "a"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 116.01,
+"end": 122.03,
+"text": "hundred fifty dollars no it's local it's only cost like",
+"id": "150 dolar tidak ada itu lokal itu hanya biaya seperti"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 122.03,
+"end": 126.73,
+"text": "about 18 dollar no way it",
+"id": "sekitar 18 dolar tidak mungkin"
+},
+{
+"group": "Q06_How_much_is_it",
+"key": "Q06-03",
+"talent": "Julia",
+"start": 126.73,
+"end": 131.83,
+"text": "looks so much more expensive how how can you do that I know right",
+"id": "terlihat jauh lebih mahal bagaimana Anda bisa melakukan yang saya tahu benar"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 1.57,
+"end": 7.55,
+"text": "okay so we're saying you're in the club it's super late uh-huh what's",
+"id": "oke jadi kita katakan Anda berada di klub itu super terlambat uh-huh apa"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 7.55,
+"end": 7.99,
+"text": "like the",
+"id": "seperti"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 7.99,
+"end": 14.31,
+"text": "vibe and the smell oh my god like I think it's the most disgusting",
+"id": "vibe and the smell oh my god like I think it's the most disgusting"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 14.31,
+"end": 15.35,
+"text": "smell ever",
+"id": "bau yang pernah"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 15.35,
+"end": 21.67,
+"text": "because you know you can feel like people sweat like alcohol",
+"id": "karena Anda tahu Anda bisa merasa seperti orang berkeringat seperti alkohol"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 21.67,
+"end": 23.01,
+"text": "and also",
+"id": "dan juga"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 23.01,
+"end": 29.47,
+"text": "like if you can still feel perfume it's like really cheap smell in",
+"id": "seperti jika Anda masih bisa merasakan parfum itu seperti benar-benar murah bau di"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 29.47,
+"end": 29.77,
+"text": "the",
+"id": "yang"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 29.63,
+"end": 30.71,
+"text": "It's like so disgusting.",
+"id": "Hal ini seperti begitu menjijikkan."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 31.35,
+"end": 36.73,
+"text": "Okay, what if a guy smells like this and he's standing beside you, you",
+"id": "Oke, bagaimana jika seorang pria bau seperti ini dan dia berdiri di samping Anda, Anda"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 36.73,
+"end": 37.71,
+"text": "know, in that crowd?",
+"id": "Kau tahu, di keramaian itu?"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 38.47,
+"end": 38.97,
+"text": "What do you think?",
+"id": "Bagaimana menurutmu?"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 39.33,
+"end": 39.69,
+"text": "Wow!",
+"id": "Wow!"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 41.76,
+"end": 45.3,
+"text": "To be honest, I feel like it's, you know, like a refreshing nose.",
+"id": "Sejujurnya, aku merasa seperti, kau tahu, seperti hidung yang menyegarkan."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 46.98,
+"end": 50.14,
+"text": "I think I would be like, it's a point that I would be even",
+"id": "Saya pikir saya akan seperti, itu adalah titik bahwa saya akan bahkan"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 50.14,
+"end": 51.14,
+"text": "interested in the person.",
+"id": "tertarik pada orang itu."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 51.54,
+"end": 51.84,
+"text": "Yeah, yeah, yeah.",
+"id": "Yeah, yeah, yeah."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 51.56,
+"end": 55.74,
+"text": "I would be like, wow, how can you do this, like, in this environment?",
+"id": "Saya akan seperti, wow, bagaimana Anda bisa melakukan ini, seperti, dalam lingkungan ini?"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 55.92,
+"end": 56.5,
+"text": "It's like, wow.",
+"id": "Ini seperti, wow."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 56.52,
+"end": 57.92,
+"text": "Would you like lean to him?",
+"id": "Apakah Anda ingin bersandar padanya?"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 58.18,
+"end": 59.16,
+"text": "Yeah, yeah, sure.",
+"id": "Ya, ya, tentu."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 59.16,
+"end": 62.64,
+"text": "like come on like to survive this yeah I need this I need this",
+"id": "like come on like to survive this yeah I need this I need this"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-01",
+"talent": "Angelika",
+"start": 62.64,
+"end": 64.02,
+"text": "to survive yeah",
+"id": "to survive yeah"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 66.28,
+"end": 71.46,
+"text": "What can you describe me like what's the smell of like a crowded beach",
+"id": "Apa yang bisa Anda menggambarkan saya seperti apa bau seperti pantai yang ramai"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 71.46,
+"end": 73.62,
+"text": "club at like sunset, you know,",
+"id": "klub di seperti matahari terbenam, Anda tahu,"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 74.52,
+"end": 74.82,
+"text": "oh",
+"id": "oh"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 74.52,
+"end": 77.16,
+"text": "My gosh, I actually work as a host at a beach club.",
+"id": "Ya ampun, aku benar-benar bekerja sebagai tuan rumah di sebuah klub pantai."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 77.24,
+"end": 81.19,
+"text": "So it smells like sweat spilled beer and",
+"id": "Jadi baunya seperti keringat tumpah bir dan"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 81.9,
+"end": 84.14,
+"text": "Everyone's yucky cheap perfumes clashing.",
+"id": "Semua orang yucky parfum murah bentrok."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 84.5,
+"end": 88.85,
+"text": "Okay. Yeah, imagine like you're in the crowd, right and",
+"id": "Ya, bayangkan seperti kau berada di kerumunan, benar dan"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 89.6,
+"end": 92.82,
+"text": "There's this guy and he's he smells like I'm gonna spray this",
+"id": "Ada orang ini dan dia baunya seperti aku akan menyemprotkan ini"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 92.82,
+"end": 94.18,
+"text": "Okay, let's see.",
+"id": "Oke, mari kita lihat."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 94.7,
+"end": 95.34,
+"text": "Be the judge.",
+"id": "Jadilah hakim."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 101.94,
+"end": 103.8,
+"text": "I think I'd go up to him.",
+"id": "Saya pikir saya akan pergi ke dia."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 106.47,
+"end": 107.49,
+"text": "I think I'd be interested.",
+"id": "Kurasa aku akan tertarik."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 107.73,
+"end": 109.19,
+"text": "Honestly, it smells so good.",
+"id": "Jujur saja, baunya enak sekali."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 109.61,
+"end": 112.25,
+"text": "It really clashes through all those disgusting smells.",
+"id": "Ini benar-benar bentrokan melalui semua bau menjijikkan."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-02",
+"talent": "Caro",
+"start": 112.57,
+"end": 113.37,
+"text": "Alright, alright, alright.",
+"id": "Baiklah, baiklah, baiklah."
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 116.07,
+"end": 121.57,
+"text": "what does usually beach club smells like after 4 p.m.",
+"id": "apa biasanya klub pantai berbau seperti setelah 4 malam"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 122.05,
+"end": 123.65,
+"text": "it smells gross like mixed",
+"id": "baunya kotor seperti dicampur"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 123.65,
+"end": 129.67,
+"text": "perfumes but taste mixed of drinks and I know don't forget the",
+"id": "parfum tapi rasa campuran minuman dan aku tahu tidak lupa"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 129.67,
+"end": 129.97,
+"text": "spilled",
+"id": "tumpah"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 129.89,
+"end": 136.03,
+"text": "cocktails and everything terrible but if a guy wearing",
+"id": "cocktails dan segala sesuatu yang mengerikan tetapi jika seorang pria mengenakan"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 136.03,
+"end": 137.11,
+"text": "this kind of perfume",
+"id": "parfum jenis ini"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 138.23,
+"end": 139.63,
+"text": "what will you think",
+"id": "apa yang akan Anda pikirkan"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 142.48,
+"end": 145.74,
+"text": "I would stand by him for sure like it smells fresh it",
+"id": "Aku akan berdiri oleh dia pasti seperti baunya segar itu"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 145.74,
+"end": 149.84,
+"text": "good I would stay with him for sure it changed the vibe isn't it?",
+"id": "baik saya akan tinggal dengan dia pasti itu berubah getaran bukan?"
+},
+{
+"group": "Q07_Pub_Vibes",
+"key": "Q07-03",
+"talent": "Julia",
+"start": 150.76,
+"end": 152.12,
+"text": "definitely okay",
+"id": "pasti baik-baik saja"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 1.0,
+"end": 2.02,
+"text": "Ready, ready.",
+"id": "Siap, siap."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 4.7,
+"end": 6.74,
+"text": "Okay, so I have two scents on me.",
+"id": "Oke, jadi saya memiliki dua aroma pada saya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 7.02,
+"end": 8.72,
+"text": "I want you to close your eyes",
+"id": "Aku ingin kau menutup matamu"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 10.28,
+"end": 12.76,
+"text": "Yeah, and then put this mic",
+"id": "Yeah, dan kemudian menempatkan mic ini"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 14.62,
+"end": 18.4,
+"text": "Yes, and I'm gonna spray this on me",
+"id": "Ya, dan aku akan menyemprotkan ini padaku"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 18.4,
+"end": 20.6,
+"text": "And tell me",
+"id": "Dan katakan padaku"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 20.6,
+"end": 22.48,
+"text": "Okay, yeah",
+"id": "Oke, yeah"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 26.44,
+"end": 28.46,
+"text": "Actually, it tastes really good",
+"id": "Sebenarnya, rasanya benar-benar baik"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 29.82,
+"end": 31.94,
+"text": "What do you think was the vibe, you know?",
+"id": "Apa yang Anda pikirkan adalah getaran, Anda tahu?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 32.04,
+"end": 32.64,
+"text": "Yeah, like",
+"id": "Ya, seperti"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 32.82,
+"end": 34.5,
+"text": "Oh, I got it.",
+"id": "Oh, aku mengerti."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 34.5,
+"end": 40.16,
+"text": "You know, it's the smell like, you know, just like luxurious lifestyle men who",
+"id": "Kau tahu, baunya seperti, kau tahu, seperti pria gaya hidup mewah yang"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 40.16,
+"end": 40.84,
+"text": "are very successful",
+"id": "sangat sukses"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 41.46,
+"end": 43.04,
+"text": "Yeah. Yeah. Yeah.",
+"id": "Ya, ya, ya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 43.62,
+"end": 44.14,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 44.14,
+"end": 45.32,
+"text": "They smell like this.",
+"id": "Baunya seperti ini."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 45.32,
+"end": 46.44,
+"text": "They smell like this.",
+"id": "Baunya seperti ini."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 47.9,
+"end": 48.2,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 48.12,
+"end": 50.84,
+"text": "Yeah, yeah, that's what comes to my mind.",
+"id": "Yeah, yeah, itulah yang datang ke pikiran saya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 50.84,
+"end": 52.36,
+"text": "I have a memory of this",
+"id": "Saya memiliki memori ini"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 58.85,
+"end": 59.37,
+"text": "Yeah,",
+"id": "Ya,"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 60.81,
+"end": 61.11,
+"text": "oh",
+"id": "oh"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 61.37,
+"end": 62.63,
+"text": "I feel it.",
+"id": "Aku merasakannya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 62.67,
+"end": 64.21,
+"text": "I feel can I open my eyes?",
+"id": "Saya merasa dapat saya membuka mata saya?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 64.41,
+"end": 64.71,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 64.49,
+"end": 69.47,
+"text": "open your eyes yeah like actually i like this one even more for bali",
+"id": "buka matamu yeah seperti sebenarnya saya suka yang satu ini bahkan lebih untuk Bali"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 69.47,
+"end": 70.83,
+"text": "yeah because you know for",
+"id": "yeah because you know for"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 70.83,
+"end": 77.17,
+"text": "everyday val like it it gives like really like bali vibe of freshness",
+"id": "Setiap hari val seperti itu memberikan seperti benar-benar seperti bali getaran kesegaran"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 77.17,
+"end": 79.03,
+"text": "fresh yeah like is it",
+"id": "segar yeah seperti itu"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 79.03,
+"end": 83.25,
+"text": "you know like seaside life and you are just like feeling like i don't",
+"id": "Anda tahu seperti kehidupan tepi laut dan Anda hanya seperti merasa seperti saya tidak"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 83.25,
+"end": 84.55,
+"text": "know i like it i really",
+"id": "{\\cHffffff}Aku benar-benar menyukainya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 84.55,
+"end": 88.87,
+"text": "like it island island life yeah i would personally prefer all my men towards",
+"id": "seperti pulau kehidupan yeah saya pribadi lebih suka semua laki-laki saya ke arah"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 88.87,
+"end": 89.71,
+"text": "the second one",
+"id": "yang kedua"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 89.71,
+"end": 91.31,
+"text": "In Bali, yes.",
+"id": "Di Bali, ya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 91.53,
+"end": 92.43,
+"text": "In Bali for sure.",
+"id": "Di Bali pasti."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-01",
+"talent": "Angelika",
+"start": 92.77,
+"end": 93.79,
+"text": "The cool man in Bali.",
+"id": "Pria keren di Bali."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 96.47,
+"end": 99.45,
+"text": "Okay, so I've got two perfumes with me.",
+"id": "Oke, jadi saya punya dua parfum dengan saya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 99.45,
+"end": 101.55,
+"text": "Yeah, we're gonna do a blind test",
+"id": "Ya, kita akan melakukan tes buta"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 101.55,
+"end": 105.71,
+"text": "Okay, I'm gonna close your eyes and I'm gonna give you like, which is",
+"id": "Oke, aku akan menutup mata Anda dan aku akan memberikan seperti, yang"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 105.71,
+"end": 106.27,
+"text": "which, okay?",
+"id": "Yang mana, oke?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 106.39,
+"end": 107.25,
+"text": "You're the judge.",
+"id": "Kau hakimnya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 107.65,
+"end": 109.09,
+"text": "Please close your eyes and hold the mic.",
+"id": "Tolong tutup matamu dan tahan mikrofonnya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 117.44,
+"end": 117.74,
+"text": "Okay",
+"id": "Oke"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 117.44,
+"end": 118.8,
+"text": "Can I open my eyes?",
+"id": "Dapatkah saya membuka mata saya?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 119.14,
+"end": 124.56,
+"text": "Yeah. Okay. Um, I'd say sexy like dinner date vibes",
+"id": "Um, aku akan mengatakan seksi seperti kencan makan malam getaran"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 125.7,
+"end": 127.6,
+"text": "Bold. Yeah, I like it.",
+"id": "Ya, aku suka."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 127.64,
+"end": 129.22,
+"text": "All right. Okay next one.",
+"id": "Baiklah, berikutnya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 137.66,
+"end": 138.82,
+"text": "Is it in my face?",
+"id": "Apakah itu di wajah saya?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 138.82,
+"end": 145.62,
+"text": "yeah okay oh this one this one's like fresh sporty",
+"id": "ya oke oh yang ini satu ini seperti sporty segar"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 145.62,
+"end": 149.52,
+"text": "just super cold i like it i like it as well",
+"id": "hanya super dingin i like it i like it as well"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 149.52,
+"end": 152.94,
+"text": "okay okay which one which one do you like which one do i prefer",
+"id": "oke oke mana yang salah satu yang melakukan Anda suka mana yang saya lebih suka"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 152.94,
+"end": 155.6,
+"text": "i think i have to go with the",
+"id": "i think saya harus pergi dengan"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 155.6,
+"end": 159.84,
+"text": "sexy one i love a sexy perfume a sexy like date night vibe yeah",
+"id": "seksi satu saya suka parfum seksi seksi seperti tanggal malam getaran yeah"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 159.84,
+"end": 161.84,
+"text": "love it this one this one was",
+"id": "love it this one this one was"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 161.84,
+"end": 163.3,
+"text": "this? Yeah, yeah, yeah.",
+"id": "Ya, ya, ya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 163.42,
+"end": 164.68,
+"text": "Yes, I love this.",
+"id": "Ya, aku suka ini."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 164.9,
+"end": 166.58,
+"text": "Intense, definitely is intense.",
+"id": "Intens, pasti intens."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-02",
+"talent": "Caro",
+"start": 167.0,
+"end": 167.86,
+"text": "Super, super good.",
+"id": "Super, super baik."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 169.95,
+"end": 174.35,
+"text": "No, Juliette, I want you to close your eyes and tell me which one",
+"id": "Tidak, Juliette, aku ingin kau menutup matamu dan katakan yang mana."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 174.35,
+"end": 176.17,
+"text": "you want to bring home tonight",
+"id": "Anda ingin membawa pulang malam ini"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 177.09,
+"end": 178.75,
+"text": "This is scent number one.",
+"id": "Ini adalah aroma nomor satu."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 178.77,
+"end": 179.97,
+"text": "Let me spray first",
+"id": "Biar aku semprot dulu."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 184.19,
+"end": 187.93,
+"text": "It smells like dark like bad boy like going out tonight",
+"id": "Baunya seperti gelap seperti anak nakal seperti akan keluar malam ini"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 188.63,
+"end": 190.17,
+"text": "Is it bad boy?",
+"id": "Apakah itu anak nakal?"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 190.61,
+"end": 191.13,
+"text": "Oh",
+"id": "Oh"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 191.13,
+"end": 191.75,
+"text": "Okay,",
+"id": "Oke,"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 192.75,
+"end": 194.11,
+"text": "and this is number two.",
+"id": "dan ini adalah nomor dua."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 197.47,
+"end": 198.37,
+"text": "I love it.",
+"id": "Aku menyukainya."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 198.37,
+"end": 199.45,
+"text": "It smells refreshing.",
+"id": "Baunya menyegarkan."
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 199.47,
+"end": 201.45,
+"text": "It smells like ocean sunny days",
+"id": "Baunya seperti laut hari cerah"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 201.45,
+"end": 203.31,
+"text": "I really love this one",
+"id": "Aku benar-benar mencintai yang satu ini"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 203.31,
+"end": 209.19,
+"text": "and if you have to choose which one you're going to choose number two",
+"id": "dan jika Anda harus memilih yang mana Anda akan memilih nomor dua"
+},
+{
+"group": "Q08_Which_one_do_you_like",
+"key": "Q08-03",
+"talent": "Julia",
+"start": 209.19,
+"end": 213.57,
+"text": "definitely number two yeah definitely yeah definitely definitely",
+"id": "pasti nomor dua ya pasti ya pasti pasti"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 1.62,
+"end": 2.22,
+"text": "Okay,",
+"id": "Oke,"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 3.52,
+"end": 8.96,
+"text": "if a guy walks past you, smelling like this, but he's wearing a singlet",
+"id": "jika seorang pria berjalan melewati Anda, berbau seperti ini, tapi dia mengenakan singlet"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 8.96,
+"end": 10.16,
+"text": "and a flip-flop,",
+"id": "dan flip-flop,"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 11.0,
+"end": 11.76,
+"text": "what do you think his job is?",
+"id": "Menurutmu apa pekerjaannya?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 11.76,
+"end": 13.22,
+"text": "Actually, I already feel the smell.",
+"id": "Sebenarnya, aku sudah merasakan baunya."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 13.42,
+"end": 13.76,
+"text": "It's so good.",
+"id": "Enak sekali."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 15.86,
+"end": 17.28,
+"text": "What does he do, you know?",
+"id": "Apa yang dia lakukan, kau tahu?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 18.48,
+"end": 25.3,
+"text": "I would say like it's someone like holding a company or like very,",
+"id": "Saya akan mengatakan seperti itu seseorang seperti memegang perusahaan atau seperti sangat,"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 25.36,
+"end": 26.64,
+"text": "very successful,",
+"id": "sangat sukses,"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 26.64,
+"end": 32.04,
+"text": "I don't know like influence or something like this someone like successful",
+"id": "Aku tidak tahu seperti pengaruh atau sesuatu seperti ini seseorang seperti sukses"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 32.74,
+"end": 36.46,
+"text": "you don't think the singlet and like the",
+"id": "Anda tidak berpikir tunggal dan seperti"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 36.46,
+"end": 38.88,
+"text": "slippers bother you come on be in Bali like",
+"id": "sandal mengganggu Anda datang pada berada di Bali seperti"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 38.88,
+"end": 43.96,
+"text": "You know it's it doesn't really matter as a way you look like if",
+"id": "Kau tahu itu tidak benar-benar penting sebagai cara Anda terlihat seperti jika"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 43.96,
+"end": 45.82,
+"text": "you smell like this if I taste a man",
+"id": "Anda bau seperti ini jika saya rasa seorang pria"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 45.82,
+"end": 46.64,
+"text": "Like smell like this.",
+"id": "Seperti bau seperti ini."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 46.64,
+"end": 47.88,
+"text": "I understand that like",
+"id": "Saya mengerti bahwa seperti"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 47.88,
+"end": 49.3,
+"text": "It's top guy.",
+"id": "Ini orang top."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 49.3,
+"end": 49.96,
+"text": "It's top guy.",
+"id": "Ini orang top."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-01",
+"talent": "Angelika",
+"start": 49.96,
+"end": 50.26,
+"text": "Yeah",
+"id": "Ya"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 53.65,
+"end": 59.07,
+"text": "So if a guy walks past you and he's just wearing like a singlet",
+"id": "Jadi jika seorang pria berjalan melewati Anda dan dia hanya memakai seperti singlet"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 59.07,
+"end": 61.77,
+"text": "a basic like fit like this with some flip-flops",
+"id": "dasar seperti cocok seperti ini dengan beberapa flip-flops"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 62.11,
+"end": 64.61,
+"text": "But like he smells like this.",
+"id": "Tapi baunya seperti ini."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 64.89,
+"end": 66.01,
+"text": "What do you think he do?",
+"id": "Menurutmu apa yang dia lakukan?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 66.21,
+"end": 68.27,
+"text": "What do you think his job is, you know, in Bali?",
+"id": "Apa yang Anda pikir pekerjaannya adalah, Anda tahu, di Bali?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 70.85,
+"end": 71.97,
+"text": "I'd say",
+"id": "Aku akan mengatakan"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 71.97,
+"end": 73.49,
+"text": "undercover boss",
+"id": "bos menyamar"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 73.49,
+"end": 77.91,
+"text": "Probably owns a couple villas, you know, maybe runs a little tech company here",
+"id": "Mungkin memiliki beberapa vila, Anda tahu, mungkin menjalankan perusahaan teknologi kecil di sini"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 77.91,
+"end": 80.17,
+"text": "and there. Yeah CEO vibes",
+"id": "Ya, CEO Vibe."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 80.17,
+"end": 82.29,
+"text": "Okay, so the singlet doesn't bother you, huh?",
+"id": "Oke, jadi singlet tidak mengganggu Anda, ya?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 82.29,
+"end": 84.51,
+"text": "No, the singlet doesn't bother me.",
+"id": "Tidak, singlet tidak mengganggu saya."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 84.57,
+"end": 88.19,
+"text": "When you have that on, it smells, it just completely",
+"id": "Ketika Anda memiliki bahwa pada, baunya, hanya benar-benar"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-02",
+"talent": "Caro",
+"start": 88.19,
+"end": 89.15,
+"text": "upgrades the outfit.",
+"id": "Upgrade pakaian."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 91.16,
+"end": 97.48,
+"text": "All right, Juliet ever guy walk past you he just wearing simple",
+"id": "Baiklah, Juliet pernah berjalan melewati Anda ia hanya mengenakan sederhana"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 97.48,
+"end": 97.84,
+"text": "singlets",
+"id": "singlet"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 99.72,
+"end": 100.92,
+"text": "Flip-flops",
+"id": "Flip-flops"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 100.92,
+"end": 102.42,
+"text": "But it smells like this.",
+"id": "Tapi baunya seperti ini."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 102.42,
+"end": 103.62,
+"text": "What do you think his job?",
+"id": "Menurutmu apa pekerjaannya?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 106.41,
+"end": 107.65,
+"text": "For sure. He's not broke.",
+"id": "Tentu saja, dia tidak bangkrut."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 107.65,
+"end": 111.27,
+"text": "He has a lot of money probably like owner of a villa or like",
+"id": "Dia memiliki banyak uang mungkin seperti pemilik villa atau seperti"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 111.27,
+"end": 112.49,
+"text": "crypto guy or something",
+"id": "pria crypto atau sesuatu"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 112.49,
+"end": 115.49,
+"text": "Yeah, so it's kind of old money, isn't it?",
+"id": "Ya, jadi itu semacam uang lama, bukan?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 116.93,
+"end": 120.55,
+"text": "So the flip-flop so the flip-flop doesn't bother you",
+"id": "Jadi flip-flop sehingga flip-flop tidak mengganggu Anda"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 120.55,
+"end": 121.63,
+"text": "No, they don't.",
+"id": "Tidak, mereka tidak."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 121.63,
+"end": 122.81,
+"text": "When you smell that good.",
+"id": "Ketika Anda bau yang baik."
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 123.31,
+"end": 124.31,
+"text": "They smell rich, isn't it?",
+"id": "Mereka bau kaya, bukan?"
+},
+{
+"group": "Q09_Guy_Pass_you",
+"key": "Q09-03",
+"talent": "Julia",
+"start": 124.43,
+"end": 125.37,
+"text": "Yeah, it smells delicious.",
+"id": "Ya, baunya lezat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 0.5,
+"end": 6.82,
+"text": "you know I've been sweating so much would you like",
+"id": "Kau tahu aku sudah berkeringat begitu banyak akan Anda suka"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 6.82,
+"end": 8.26,
+"text": "that's making you like",
+"id": "yang membuat Anda seperti"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 8.26,
+"end": 13.56,
+"text": "hug me or slap me what type of question is it yeah you know",
+"id": "memeluk saya atau menampar saya apa jenis pertanyaan adalah yeah kau tahu"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 13.56,
+"end": 14.48,
+"text": "I'm against violence",
+"id": "Aku menentang kekerasan."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 14.48,
+"end": 19.06,
+"text": "but I don't want to hug you I'm sorry okay I like spray this",
+"id": "tapi aku tidak ingin memelukmu aku minta maaf oke aku suka semprot ini"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 19.06,
+"end": 21.66,
+"text": "on me does this",
+"id": "Pada saya melakukan ini"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 21.66,
+"end": 22.54,
+"text": "change your mind",
+"id": "berubah pikiran"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-01",
+"talent": "Angelika",
+"start": 28.49,
+"end": 31.01,
+"text": "is the perfume guys is the perfume",
+"id": "adalah parfum cowok adalah parfum"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 33.12,
+"end": 34.92,
+"text": "Okay, quick game.",
+"id": "Oke, permainan cepat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 35.34,
+"end": 36.9,
+"text": "Do you want to hug me or slap me?",
+"id": "Kau ingin memelukku atau menamparku?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 37.08,
+"end": 38.02,
+"text": "But I'm all sweaty.",
+"id": "Tapi aku berkeringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 39.4,
+"end": 42.96,
+"text": "Slap? I hate sweaty guys, especially the sweat Oda.",
+"id": "Aku benci pria berkeringat, terutama Oda yang berkeringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 43.44,
+"end": 46.88,
+"text": "Oh yeah? Look, let me use this first, okay?",
+"id": "Dengar, biarkan aku menggunakan ini dulu, oke?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 52.31,
+"end": 55.63,
+"text": "What? Oh my god, I'll hug you for that!",
+"id": "Ya Tuhan, aku akan memelukmu untuk itu!"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 57.15,
+"end": 57.45,
+"text": "See?",
+"id": "Lihat?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 57.51,
+"end": 60.41,
+"text": "That's crazy, it completely took away the sweat smell.",
+"id": "Itu gila, benar-benar menghilangkan bau keringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 60.65,
+"end": 61.99,
+"text": "It smells like ice and mint.",
+"id": "Baunya seperti es dan mint."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 62.33,
+"end": 64.95,
+"text": "Yeah. Okay, then it's a good perfume?",
+"id": "Baiklah, kalau begitu ini parfum yang bagus?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 65.35,
+"end": 66.81,
+"text": "Yeah, I would buy it.",
+"id": "Ya, aku akan membelinya."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-02",
+"talent": "?",
+"start": 66.81,
+"end": 67.35,
+"text": "Okay",
+"id": "Oke"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 70.77,
+"end": 72.37,
+"text": "Okay, so look at me.",
+"id": "Oke, jadi lihat aku."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 72.37,
+"end": 73.17,
+"text": "I'm all sweaty.",
+"id": "Aku berkeringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 73.55,
+"end": 75.25,
+"text": "Do you want to hug me or slap me?",
+"id": "Kau ingin memelukku atau menamparku?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 75.81,
+"end": 80.23,
+"text": "Slap. I hate sweaty guys and especially the sweat smell.",
+"id": "Aku benci pria berkeringat dan terutama bau keringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 80.63,
+"end": 81.27,
+"text": "So yeah, slap.",
+"id": "Jadi ya, menampar."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 81.49,
+"end": 85.37,
+"text": "Oh, wait. Look, I'm going to add this to me.",
+"id": "Dengar, aku akan menambahkan ini padaku."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 85.37,
+"end": 85.95,
+"text": "Okay.",
+"id": "Oke."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 86.29,
+"end": 86.69,
+"text": "Look.",
+"id": "Lihat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 88.78,
+"end": 89.26,
+"text": "Now smell.",
+"id": "Sekarang bau."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 91.44,
+"end": 93.92,
+"text": "Okay. Maybe I'll take it back.",
+"id": "Mungkin aku akan mengambilnya kembali."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 94.18,
+"end": 96.68,
+"text": "It actually smells good even though you're sweaty.",
+"id": "Baunya enak meskipun kau berkeringat."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 96.86,
+"end": 99.56,
+"text": "That's insane. It smells like ice and mint.",
+"id": "Baunya seperti es dan mint."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 100.22,
+"end": 101.4,
+"text": "I actually kind of love it.",
+"id": "Aku benar-benar jenis menyukainya."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 101.56,
+"end": 102.22,
+"text": "I'll give you a hug.",
+"id": "Aku akan memelukmu."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 105.63,
+"end": 106.63,
+"text": "So it's a good perfume?",
+"id": "Jadi itu parfum yang baik?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 107.09,
+"end": 107.93,
+"text": "Yeah, I'd say so.",
+"id": "Ya, kurasa begitu."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-03",
+"talent": "?",
+"start": 107.97,
+"end": 109.05,
+"text": "A really massive smell.",
+"id": "Bau yang sangat besar."
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-04",
+"talent": "Julia",
+"start": 112.01,
+"end": 115.93,
+"text": "Quick game do you want to hug me or slap me?",
+"id": "Permainan cepat kau ingin memelukku atau menamparku?"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-04",
+"talent": "Julia",
+"start": 115.97,
+"end": 117.73,
+"text": "Oh skip no hug",
+"id": "Oh skip no hug"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-04",
+"talent": "Julia",
+"start": 117.73,
+"end": 119.41,
+"text": "Because I'm sweaty",
+"id": "Karena aku berkeringat"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-04",
+"talent": "Julia",
+"start": 119.41,
+"end": 120.93,
+"text": "Yes",
+"id": "Ya"
+},
+{
+"group": "Q10_Hug_or_slap",
+"key": "Q10-04",
+"talent": "Julia",
+"start": 120.93,
+"end": 124.37,
+"text": "No, how if I wear this perfume?",
+"id": "Tidak, bagaimana jika aku memakai parfum ini?"
+},
+{
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
 "start": 0.5,
 "end": 3.1,
-"text": "Halo seriusan, pake parfum waktu lagi keringetan?",
-"id": "Halo seriusan, pake parfum waktu lagi keringetan?"
+"text": "Halo seriusan pake parfum waktu lagi keringetan?",
+"id": "Halo seriusan pake parfum waktu lagi keringetan?"
 },
 {
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
 "start": 3.2,
-"end": 4.12,
+"end": 4.14,
 "text": "Tambah bau gak sih?",
 "id": "Tambah bau gak sih?"
 },
@@ -21,7 +4728,7 @@
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
-"start": 4.22,
+"start": 4.24,
 "end": 6.16,
 "text": "Kalian salah pake parfumnya guys",
 "id": "Kalian salah pake parfumnya guys"
@@ -77,14 +4784,14 @@
 "talent": "KOL1",
 "start": 18.04,
 "end": 21.0,
-"text": "Warna jusnya udah biru gini, seger banget ga sih dilihat?",
-"id": "Warna jusnya udah biru gini, seger banget ga sih dilihat?"
+"text": "Warna jusnya udah biru gini, seger banget ga sih diliat?",
+"id": "Warna jusnya udah biru gini, seger banget ga sih diliat?"
 },
 {
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
-"start": 21.12,
+"start": 21.14,
 "end": 23.72,
 "text": "Terus kalian tuh bakal dapet uangnya yang seger banget",
 "id": "Terus kalian tuh bakal dapet uangnya yang seger banget"
@@ -95,15 +4802,15 @@
 "talent": "KOL1",
 "start": 23.72,
 "end": 26.42,
-"text": "Bakal dapet uang lemon yang citrusy",
-"id": "Bakal dapet uang lemon yang citrusy"
+"text": "Wah, bakal dapet uangnya lemon yang sitrusi",
+"id": "Wah, bakal dapet uangnya lemon yang sitrusi"
 },
 {
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
 "start": 26.42,
-"end": 28.76,
+"end": 28.74,
 "text": "Terus kayak ada sedikit green yang enak banget disini guys",
 "id": "Terus kayak ada sedikit green yang enak banget disini guys"
 },
@@ -111,7 +4818,7 @@
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
-"start": 28.76,
+"start": 28.74,
 "end": 31.28,
 "text": "Ditambah kayak ada floral yang uplifting gitu",
 "id": "Ditambah kayak ada floral yang uplifting gitu"
@@ -139,7 +4846,7 @@
 "key": "KOL-01",
 "talent": "KOL1",
 "start": 35.78,
-"end": 37.38,
+"end": 37.36,
 "text": "Panas-panas lang keringetan olahraga",
 "id": "Panas-panas lang keringetan olahraga"
 },
@@ -147,7 +4854,7 @@
 "group": "KOL",
 "key": "KOL-01",
 "talent": "KOL1",
-"start": 37.38,
+"start": 37.36,
 "end": 38.3,
 "text": "Cakep banget wey",
 "id": "Cakep banget wey"
@@ -193,18 +4900,9 @@
 "key": "KOL-01",
 "talent": "KOL1",
 "start": 46.92,
-"end": 48.46,
-"text": "Gak percaya langsung aja cobain",
-"id": "Gak percaya langsung aja cobain"
-},
-{
-"group": "KOL",
-"key": "KOL-01",
-"talent": "KOL1",
-"start": 48.46,
 "end": 49.28,
-"text": "Renza yang komen",
-"id": "Renza yang komen"
+"text": "Gak percaya langsung aja cobain Renza yang komen",
+"id": "Gak percaya langsung aja cobain Renza yang komen"
 },
 {
 "group": "KOL",
@@ -229,15 +4927,15 @@
 "key": "KOL-02",
 "talent": "KOL2",
 "start": 55.16,
-"end": 58.88,
-"text": "Dari botolnya aja udah kelihatannya, ini parfum yang fresh banget, ga sih?",
-"id": "Dari botolnya aja udah kelihatannya, ini parfum yang fresh banget, ga sih?"
+"end": 58.9,
+"text": "Dari botolnya aja udah kelihatannya ini parfum yang fresh banget, ga sih?",
+"id": "Dari botolnya aja udah kelihatannya ini parfum yang fresh banget, ga sih?"
 },
 {
 "group": "KOL",
 "key": "KOL-02",
 "talent": "KOL2",
-"start": 58.98,
+"start": 59.0,
 "end": 60.18,
 "text": "Ini botolnya mahal banget, guys.",
 "id": "Ini botolnya mahal banget, guys."
@@ -256,7 +4954,7 @@
 "key": "KOL-02",
 "talent": "KOL2",
 "start": 62.92,
-"end": 63.72,
+"end": 63.68,
 "text": "Oke, test sprayer.",
 "id": "Oke, test sprayer."
 },
@@ -266,17 +4964,17 @@
 "talent": "KOL2",
 "start": 65.54,
 "end": 66.58,
-"text": "Uh, catok.",
-"id": "Uh, catok."
+"text": "Uh, cakep.",
+"id": "Uh, cakep."
 },
 {
 "group": "KOL",
 "key": "KOL-02",
 "talent": "KOL2",
-"start": 66.78,
-"end": 67.08,
-"text": "Uh!",
-"id": "Uh!"
+"start": 66.84,
+"end": 67.14,
+"text": "Uh.",
+"id": "Uh."
 },
 {
 "group": "KOL",
@@ -292,7 +4990,7 @@
 "key": "KOL-02",
 "talent": "KOL2",
 "start": 71.76,
-"end": 76.08,
+"end": 76.1,
 "text": "Semakin ke dry down, kalian bakal dapet wangi floral dari jasmine dan bunga violet,",
 "id": "Semakin ke dry down, kalian bakal dapet wangi floral dari jasmine dan bunga violet,"
 },
@@ -336,7 +5034,7 @@
 "group": "KOL",
 "key": "KOL-02",
 "talent": "KOL2",
-"start": 86.54,
+"start": 86.52,
 "end": 89.14,
 "text": "Ini parfum yang susah salah kalau kalian beli ya guys.",
 "id": "Ini parfum yang susah salah kalau kalian beli ya guys."
@@ -345,7 +5043,7 @@
 "group": "KOL",
 "key": "KOL-02",
 "talent": "KOL2",
-"start": 89.32,
+"start": 89.34,
 "end": 89.92,
 "text": "Gas ya menurutku.",
 "id": "Gas ya menurutku."
@@ -364,7 +5062,7 @@
 "key": "KOL-03",
 "talent": "KOL3",
 "start": 97.67,
-"end": 100.75,
+"end": 100.73,
 "text": "Itu adalah mindset gue sebelum ketemu Coolman.",
 "id": "Itu adalah mindset gue sebelum ketemu Coolman."
 },
@@ -372,7 +5070,7 @@
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 101.27,
+"start": 101.29,
 "end": 107.01,
 "text": "Jujur parfum ini membuka knowledge gue soal parfum under 200 ribuan yang harganya terjangkau.",
 "id": "Jujur parfum ini membuka knowledge gue soal parfum under 200 ribuan yang harganya terjangkau."
@@ -381,34 +5079,34 @@
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 107.53,
-"end": 107.99,
-"text": "Asik.",
-"id": "Asik."
+"start": 107.99,
+"end": 113.09,
+"text": "Karena kalian sering gak sih ketemu parfum under 200 ribuan, bau nya tuh mungkin",
+"id": "Karena kalian sering gak sih ketemu parfum under 200 ribuan, bau nya tuh mungkin"
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 108.17,
-"end": 111.81,
-"text": "Karena kalian sering gak sih ketemu parfum under 200 ribuan,",
-"id": "Karena kalian sering gak sih ketemu parfum under 200 ribuan,"
+"start": 113.09,
+"end": 113.95,
+"text": "norak,",
+"id": "norak,"
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 112.25,
-"end": 115.29,
-"text": "bau nya tuh mungkin norak, pakainya harus darder doh.",
-"id": "bau nya tuh mungkin norak, pakainya harus darder doh."
+"start": 114.07,
+"end": 115.57,
+"text": "pakenya harus darder doh.",
+"id": "pakenya harus darder doh."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 116.97,
+"start": 116.99,
 "end": 118.47,
 "text": "Gitu, iya kan?",
 "id": "Gitu, iya kan?"
@@ -418,34 +5116,25 @@
 "key": "KOL-03",
 "talent": "KOL3",
 "start": 118.47,
-"end": 124.55,
-"text": "Nah, sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya.",
-"id": "Nah, sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya."
+"end": 124.47,
+"text": "Nah sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya.",
+"id": "Nah sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 130.17,
-"end": 131.27,
-"text": "Tuh, cakep kan?",
-"id": "Tuh, cakep kan?"
+"start": 129.85,
+"end": 135.25,
+"text": "Tuh cakep kan, wanginya tuh citrus tapi ada Hint Mask and Sandalwood.",
+"id": "Tuh cakep kan, wanginya tuh citrus tapi ada Hint Mask and Sandalwood."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 131.45,
-"end": 135.19,
-"text": "Wanginya tuh citrus, tapi ada Hint Mask and Sandalwood.",
-"id": "Wanginya tuh citrus, tapi ada Hint Mask and Sandalwood."
-},
-{
-"group": "KOL",
-"key": "KOL-03",
-"talent": "KOL3",
-"start": 135.51,
-"end": 139.05,
+"start": 135.55,
+"end": 139.07,
 "text": "Gue udah sering pake ini untuk jogging, gue habis jogging, habis basketan juga.",
 "id": "Gue udah sering pake ini untuk jogging, gue habis jogging, habis basketan juga."
 },
@@ -453,35 +5142,35 @@
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 139.35,
-"end": 142.51,
-"text": "Parfum ini tuh bikin badan gue jadi seger dan nggak bau kecut.",
-"id": "Parfum ini tuh bikin badan gue jadi seger dan nggak bau kecut."
+"start": 139.33,
+"end": 142.53,
+"text": "Parfum ini tuh bikin badan gue jadi seger dan gak bau kecut.",
+"id": "Parfum ini tuh bikin badan gue jadi seger dan gak bau kecut."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 143.37,
-"end": 144.73,
-"text": "Very, very worth it.",
-"id": "Very, very worth it."
+"start": 143.39,
+"end": 144.77,
+"text": "Very very worth it.",
+"id": "Very very worth it."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
 "start": 144.89,
-"end": 147.83,
-"text": "Menurut gue dengan harga segini, kalian harus coba sih.",
-"id": "Menurut gue dengan harga segini, kalian harus coba sih."
+"end": 147.87,
+"text": "Menurut gue dengan harga segini kalian harus coba sih.",
+"id": "Menurut gue dengan harga segini kalian harus coba sih."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 147.99,
-"end": 149.63,
+"start": 148.01,
+"end": 149.65,
 "text": "Renza Coolman sekarang.",
 "id": "Renza Coolman sekarang."
 },
@@ -489,19 +5178,19 @@
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 151.17,
-"end": 157.47,
-"text": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang kalian coba.",
-"id": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang kalian coba."
+"start": 151.27,
+"end": 157.41,
+"text": "Menurut gue dengan harga segini kalian harus coba sih, Renza Coolman sekarang kalian coba.",
+"id": "Menurut gue dengan harga segini kalian harus coba sih, Renza Coolman sekarang kalian coba."
 },
 {
 "group": "KOL",
 "key": "KOL-03",
 "talent": "KOL3",
-"start": 157.79,
-"end": 162.89,
-"text": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang coba sekarang.",
-"id": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang coba sekarang."
+"start": 157.65,
+"end": 162.87,
+"text": "Menurut gue dengan harga segini kalian harus coba sih, Renza Coolman sekarang, coba sekarang.",
+"id": "Menurut gue dengan harga segini kalian harus coba sih, Renza Coolman sekarang, coba sekarang."
 },
 {
 "group": "KOL",
@@ -635,14 +5324,14 @@
 "talent": "KOL5",
 "start": 237.07,
 "end": 239.53,
-"text": "Cuy lu pernah ga baru mulai olahraga terus ketika mikir,",
-"id": "Cuy lu pernah ga baru mulai olahraga terus ketika mikir,"
+"text": "Cuy lu pernah ga baru mulai olahraga, terus ketika mikir,",
+"id": "Cuy lu pernah ga baru mulai olahraga, terus ketika mikir,"
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 239.65,
+"start": 239.63,
 "end": 241.21,
 "text": "aduh, gue udah pake parfum apa belum ya?",
 "id": "aduh, gue udah pake parfum apa belum ya?"
@@ -653,8 +5342,8 @@
 "talent": "KOL5",
 "start": 241.39,
 "end": 244.29,
-"text": "Gue sering banget lagi kayak gitu, bukan karena ga pake tapi ya ilang aja",
-"id": "Gue sering banget lagi kayak gitu, bukan karena ga pake tapi ya ilang aja"
+"text": "Gue sering banget lagi kayak gitu, bukan karena ga pake, tapi ya ilang aja",
+"id": "Gue sering banget lagi kayak gitu, bukan karena ga pake, tapi ya ilang aja"
 },
 {
 "group": "KOL",
@@ -678,7 +5367,7 @@
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 248.09,
+"start": 248.07,
 "end": 251.21,
 "text": "Nah, gue baru nemuin satu parfum dan ini proyeksinya gila-gilaan sih.",
 "id": "Nah, gue baru nemuin satu parfum dan ini proyeksinya gila-gilaan sih."
@@ -696,44 +5385,44 @@
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 252.85,
-"end": 254.99,
-"text": "Begitu spray, wanginya tuh fresh kayak abis mandi,",
-"id": "Begitu spray, wanginya tuh fresh kayak abis mandi,"
+"start": 252.83,
+"end": 256.63,
+"text": "Begitu spray, wanginya tuh fresh kayak abis mandi, terus lama-lama jadi sedikit warm",
+"id": "Begitu spray, wanginya tuh fresh kayak abis mandi, terus lama-lama jadi sedikit warm"
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 255.07,
+"start": 256.63,
 "end": 257.49,
-"text": "terus lama-lama jadi sedikit warm yang maskulin gitu.",
-"id": "terus lama-lama jadi sedikit warm yang maskulin gitu."
+"text": "yang maskulin gitu.",
+"id": "yang maskulin gitu."
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 257.67,
-"end": 259.35,
-"text": "Gue pernah sih nyoba beberapa parfum sih terus,",
-"id": "Gue pernah sih nyoba beberapa parfum sih terus,"
+"start": 257.65,
+"end": 261.25,
+"text": "Gue pernah sih nyoba beberapa parfum sih terus, tapi wanginya tuh nyegak dan terlalu",
+"id": "Gue pernah sih nyoba beberapa parfum sih terus, tapi wanginya tuh nyegak dan terlalu"
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 259.41,
+"start": 261.25,
 "end": 262.93,
-"text": "tapi wanginya tuh nyegak dan terlalu tajam, jadi bikin ga nyaman gitu loh.",
-"id": "tapi wanginya tuh nyegak dan terlalu tajam, jadi bikin ga nyaman gitu loh."
+"text": "tajam, jadi bikin ga nyaman gitu loh.",
+"id": "tajam, jadi bikin ga nyaman gitu loh."
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 263.15,
-"end": 266.39,
+"start": 263.11,
+"end": 266.41,
 "text": "And luckily I found this perfume, which is exactly what I was looking for.",
 "id": "And luckily I found this perfume, which is exactly what I was looking for."
 },
@@ -741,19 +5430,19 @@
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 266.39,
-"end": 269.03,
-"text": "Ada wangi sitrusnya tapi aman banget waktu dipake",
-"id": "Ada wangi sitrusnya tapi aman banget waktu dipake"
+"start": 266.41,
+"end": 269.07,
+"text": "Ada wangi sitrusnya tapi aman banget waktu dipakai",
+"id": "Ada wangi sitrusnya tapi aman banget waktu dipakai"
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 269.03,
+"start": 269.07,
 "end": 271.89,
-"text": "Projection nya tuh gila, kecium 2-3 meter",
-"id": "Projection nya tuh gila, kecium 2-3 meter"
+"text": "Projectionnya tuh gila, kecium 2-3 meter",
+"id": "Projectionnya tuh gila, kecium 2-3 meter"
 },
 {
 "group": "KOL",
@@ -761,8 +5450,8 @@
 "talent": "KOL5",
 "start": 271.89,
 "end": 274.15,
-"text": "Parfum ini tuh literal ini ninggalin jejak pas lu lewat",
-"id": "Parfum ini tuh literal ini ninggalin jejak pas lu lewat"
+"text": "Parfum ini tuh literal ini ninggalin jejak pas lo lewat",
+"id": "Parfum ini tuh literal ini ninggalin jejak pas lo lewat"
 },
 {
 "group": "KOL",
@@ -770,8 +5459,8 @@
 "talent": "KOL5",
 "start": 274.15,
 "end": 275.87,
-"text": "Makanya cocok banget kalo dipake olahraga",
-"id": "Makanya cocok banget kalo dipake olahraga"
+"text": "Makanya cocok banget kalo dipakai olahraga",
+"id": "Makanya cocok banget kalo dipakai olahraga"
 },
 {
 "group": "KOL",
@@ -779,15 +5468,15 @@
 "talent": "KOL5",
 "start": 275.87,
 "end": 278.31,
-"text": "Dan longevity nya tuh tahan sampe dengan 7 jam",
-"id": "Dan longevity nya tuh tahan sampe dengan 7 jam"
+"text": "And longevity-nya tuh tahan sampai dengan 7 jam",
+"id": "And longevity-nya tuh tahan sampai dengan 7 jam"
 },
 {
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
 "start": 278.31,
-"end": 281.43,
+"end": 281.41,
 "text": "Oke, so ini satu rekomendasi parfum lagi dari gue yang wajib lo punya",
 "id": "Oke, so ini satu rekomendasi parfum lagi dari gue yang wajib lo punya"
 },
@@ -795,8 +5484,8 @@
 "group": "KOL",
 "key": "KOL-05",
 "talent": "KOL5",
-"start": 281.43,
-"end": 282.59,
+"start": 281.41,
+"end": 282.57,
 "text": "Renza Coolman",
 "id": "Renza Coolman"
 }
