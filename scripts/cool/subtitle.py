@@ -60,7 +60,19 @@ def translate(texts):
     from transformers import MarianMTModel, MarianTokenizer
     name = "Helsinki-NLP/opus-mt-en-id"
     tok = MarianTokenizer.from_pretrained(name)
-    mdl = MarianMTModel.from_pretrained(name)
+    try:
+        mdl = MarianMTModel.from_pretrained(name)
+    except Exception as e:  # checkpoint lama (non-zip) ditolak torch>=2.6 weights_only
+        print(f"[sub] muat model biasa gagal ({type(e).__name__}), pakai torch.load manual", flush=True)
+        import torch
+        from huggingface_hub import hf_hub_download
+        from transformers import MarianConfig
+        mdl = MarianMTModel(MarianConfig.from_pretrained(name))
+        sd = torch.load(hf_hub_download(name, "pytorch_model.bin"), map_location="cpu", weights_only=False)
+        missing, unexpected = mdl.load_state_dict(sd, strict=False)
+        print(f"[sub] missing={len(missing)} unexpected={len(unexpected)}", flush=True)
+        mdl.tie_weights()
+    mdl.eval()
     res = []
     for i in range(0, len(texts), 16):
         batch = tok(texts[i:i + 16], return_tensors="pt", padding=True, truncation=True)

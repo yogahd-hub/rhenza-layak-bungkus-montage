@@ -21,10 +21,14 @@ on:
         type: choice
         options: [medium, small, large-v3]
         default: medium
-      OUT_NAME:
-        description: "Nama folder hasil di dalam folder Drive output"
+      OUT_FOLDER_ID:
+        description: "ID folder Drive tujuan hasil (04. Bahan HV Rhenza)"
         type: string
-        default: "Cool Parfum Rhenza - subtitle montage"
+        default: "1_5SipoC20xDEN3cRRaPAD60IDrBAh89O"
+      OUT_NAME:
+        description: "Subfolder hasil = nama varian produk"
+        type: string
+        default: "Cool"
       TEST_LIMIT:
         description: "Uji coba: hanya N klip pertama + semua KOL (0 = semua)"
         type: string
@@ -160,9 +164,9 @@ jobs:
       - name: Upload ke Drive
         run: |
           du -sh final/*
-          rclone copy final "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ vars.DRIVE_OUTPUT_FOLDER_ID }}" \
+          rclone copy final "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ inputs.OUT_FOLDER_ID }}" \
             --transfers 4 --drive-chunk-size 64M --stats 30s --stats-one-line
-          rclone lsjson -R --files-only "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ vars.DRIVE_OUTPUT_FOLDER_ID }}" \
+          rclone lsjson -R --files-only "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ inputs.OUT_FOLDER_ID }}" \
             | jq -r '.[] | "\(.Path)\t\(.ID)\t\(.Size)"' > output/cool/drive_files.tsv
           cat output/cool/drive_files.tsv
       - name: Commit hasil
