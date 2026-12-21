@@ -1,0 +1,37 @@
+name: Preview master Cool
+
+on:
+  workflow_dispatch:
+    inputs:
+      MASTERS:
+        description: "Nama file di previews/ tanpa .txt, dipisah spasi (mis. M001 M002)"
+        type: string
+        default: "M001"
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang alat
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+      - name: Ambil montage yang dipakai
+        run: |
+          mkdir -p m
+          for M in ${{ inputs.MASTERS }}; do grep -v '^#' previews/$M.txt | awk 'NF{print $1".mp4"}'; done | sort -u > need.txt
+          cat need.txt
+          rclone copy "gdrive:Cool/montage" m --drive-root-folder-id 1_5SipoC20xDEN3cRRaPAD60IDrBAh89O --files-from need.txt
+      - name: Render
+        run: for M in ${{ inputs.MASTERS }}; do python scripts/cool/preview.py previews/$M.txt m out/$M.mp4; done
+      - name: Upload ke Drive (Cool/preview)
+        run: rclone copy out "gdrive:Cool/preview" --drive-root-folder-id 1_5SipoC20xDEN3cRRaPAD60IDrBAh89O

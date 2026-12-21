@@ -1,0 +1,6 @@
+# MASTER 001 v3 - Pacar jarang mandi (Q04)
+Q04_Your_bf_shower 3.4 8.4     # Angelika: tanya pacar mandi
+Q04_Your_bf_shower 11.2 12.4   # Angelika: "No. Come on."
+Q04_Your_bf_shower 15.1 25.0   # Angelika: semprot + cium + "Oh my god it smells so good"
+Q04_Your_bf_shower 68.6 82.3   # Caro: semprot ke tangan + cium + "cold shower"
+KOL 82.5 89.1                  # KOL2: kena keringat tambah enak + CTA
