@@ -1,0 +1,53 @@
+name: Lembar frame per detik (Cool)
+
+on:
+  workflow_dispatch:
+    inputs:
+      FOLDER_ID:
+        description: "ID folder induk (04. Bahan HV Rhenza)"
+        type: string
+        default: "1_5SipoC20xDEN3cRRaPAD60IDrBAh89O"
+      SUBPATH:
+        description: "Path montage di dalam folder induk"
+        type: string
+        default: "Cool/montage"
+
+permissions:
+  contents: write
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang alat
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+      - name: Ambil montage 540p
+        run: |
+          mkdir -p m
+          rclone copy "gdrive:${{ inputs.SUBPATH }}" m --drive-root-folder-id "${{ inputs.FOLDER_ID }}" --include "*_540p.mp4"
+          ls -la m
+      - name: Frame per detik
+        run: |
+          out=output/cool/frames; rm -rf $out; mkdir -p $out
+          F=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+          for f in m/*_540p.mp4; do
+            g=$(basename "$f" _540p.mp4)
+            ffmpeg -v error -y -i "$f" -vf "fps=1,scale=135:240,drawtext=fontfile=$F:text='%{eif\:floor(t)\:d}':x=4:y=4:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.7,tile=10x6" -q:v 5 "$out/${g}_%02d.jpg"
+          done
+          ls $out | wc -l
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/cool/frames
+          git commit -m "Lembar frame per detik Cool" || echo "tidak ada perubahan"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
