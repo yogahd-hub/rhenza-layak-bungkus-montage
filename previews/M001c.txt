@@ -1,0 +1,4 @@
+# MASTER 001 v4 - Hug or Slap (satu take utuh per cewek, potong hanya di jeda)
+Q10_Hug_or_slap 35.1 56.2      # Cewek dress coklat: hug or slap -> slap -> semprot -> peluk
+Q10_Hug_or_slap 115.8 134.3    # Julia: no hug -> cowok semprot -> buka tangan -> peluk
+KOL 42.6 49.3                  # KOL1: kena keringat tambah enak + CTA
