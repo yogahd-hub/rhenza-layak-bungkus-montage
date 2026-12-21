@@ -1,0 +1,803 @@
+[
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 0.5,
+"end": 3.1,
+"text": "Halo seriusan, pake parfum waktu lagi keringetan?",
+"id": "Halo seriusan, pake parfum waktu lagi keringetan?"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 3.2,
+"end": 4.12,
+"text": "Tambah bau gak sih?",
+"id": "Tambah bau gak sih?"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 4.22,
+"end": 6.16,
+"text": "Kalian salah pake parfumnya guys",
+"id": "Kalian salah pake parfumnya guys"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 6.16,
+"end": 7.66,
+"text": "Iya, salah parfum maksudnya",
+"id": "Iya, salah parfum maksudnya"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 7.66,
+"end": 9.32,
+"text": "Parfum kan ada banyak banget tuh",
+"id": "Parfum kan ada banyak banget tuh"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 9.32,
+"end": 12.96,
+"text": "Kalian tuh harus pake parfum yang kena keringetan tambah enak guys",
+"id": "Kalian tuh harus pake parfum yang kena keringetan tambah enak guys"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 12.96,
+"end": 16.1,
+"text": "Salah hatunya juga nih, Renza yang Coolman guys",
+"id": "Salah hatunya juga nih, Renza yang Coolman guys"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 16.1,
+"end": 18.04,
+"text": "Ini enak banget kalo kalian pake siang-siang",
+"id": "Ini enak banget kalo kalian pake siang-siang"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 18.04,
+"end": 21.0,
+"text": "Warna jusnya udah biru gini, seger banget ga sih dilihat?",
+"id": "Warna jusnya udah biru gini, seger banget ga sih dilihat?"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 21.12,
+"end": 23.72,
+"text": "Terus kalian tuh bakal dapet uangnya yang seger banget",
+"id": "Terus kalian tuh bakal dapet uangnya yang seger banget"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 23.72,
+"end": 26.42,
+"text": "Bakal dapet uang lemon yang citrusy",
+"id": "Bakal dapet uang lemon yang citrusy"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 26.42,
+"end": 28.76,
+"text": "Terus kayak ada sedikit green yang enak banget disini guys",
+"id": "Terus kayak ada sedikit green yang enak banget disini guys"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 28.76,
+"end": 31.28,
+"text": "Ditambah kayak ada floral yang uplifting gitu",
+"id": "Ditambah kayak ada floral yang uplifting gitu"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 31.28,
+"end": 33.84,
+"text": "Dan semakin ngedry down dia tuh semakin maski lagi",
+"id": "Dan semakin ngedry down dia tuh semakin maski lagi"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 33.84,
+"end": 35.78,
+"text": "Ini enak banget kalo kalian pake siang-siang",
+"id": "Ini enak banget kalo kalian pake siang-siang"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 35.78,
+"end": 37.38,
+"text": "Panas-panas lang keringetan olahraga",
+"id": "Panas-panas lang keringetan olahraga"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 37.38,
+"end": 38.3,
+"text": "Cakep banget wey",
+"id": "Cakep banget wey"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 38.3,
+"end": 39.42,
+"text": "Kayak paddle gitu",
+"id": "Kayak paddle gitu"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 39.42,
+"end": 42.82,
+"text": "Terus kayak jalan malam di GBK itu juga oke banget pake ini wey",
+"id": "Terus kayak jalan malam di GBK itu juga oke banget pake ini wey"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 42.82,
+"end": 45.2,
+"text": "Dan ini kalo kena keringat tambah enak lagi guys",
+"id": "Dan ini kalo kena keringat tambah enak lagi guys"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 45.2,
+"end": 46.92,
+"text": "Keringat kalian kayak jadi auto wangi gitu",
+"id": "Keringat kalian kayak jadi auto wangi gitu"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 46.92,
+"end": 48.46,
+"text": "Gak percaya langsung aja cobain",
+"id": "Gak percaya langsung aja cobain"
+},
+{
+"group": "KOL",
+"key": "KOL-01",
+"talent": "KOL1",
+"start": 48.46,
+"end": 49.28,
+"text": "Renza yang komen",
+"id": "Renza yang komen"
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 49.8,
+"end": 53.9,
+"text": "Salah satu king parfum buat panas-panasan dari brand Renza.",
+"id": "Salah satu king parfum buat panas-panasan dari brand Renza."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 54.18,
+"end": 55.06,
+"text": "Cool, man.",
+"id": "Cool, man."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 55.16,
+"end": 58.88,
+"text": "Dari botolnya aja udah kelihatannya, ini parfum yang fresh banget, ga sih?",
+"id": "Dari botolnya aja udah kelihatannya, ini parfum yang fresh banget, ga sih?"
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 58.98,
+"end": 60.18,
+"text": "Ini botolnya mahal banget, guys.",
+"id": "Ini botolnya mahal banget, guys."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 60.22,
+"end": 62.84,
+"text": "Kalian lihat build quality-nya tuh menurut gue kokoh banget, boi.",
+"id": "Kalian lihat build quality-nya tuh menurut gue kokoh banget, boi."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 62.92,
+"end": 63.72,
+"text": "Oke, test sprayer.",
+"id": "Oke, test sprayer."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 65.54,
+"end": 66.58,
+"text": "Uh, catok.",
+"id": "Uh, catok."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 66.78,
+"end": 67.08,
+"text": "Uh!",
+"id": "Uh!"
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 67.58,
+"end": 71.66,
+"text": "Kalian langsung disambut sama wangi lemon yang seger dan sedikit kecut.",
+"id": "Kalian langsung disambut sama wangi lemon yang seger dan sedikit kecut."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 71.76,
+"end": 76.08,
+"text": "Semakin ke dry down, kalian bakal dapet wangi floral dari jasmine dan bunga violet,",
+"id": "Semakin ke dry down, kalian bakal dapet wangi floral dari jasmine dan bunga violet,"
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 76.14,
+"end": 76.44,
+"text": "guys.",
+"id": "guys."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 76.52,
+"end": 78.48,
+"text": "Terus juga ada sedikit kesan ozonic gitu loh.",
+"id": "Terus juga ada sedikit kesan ozonic gitu loh."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 78.48,
+"end": 82.38,
+"text": "Ini menurutku cocok banget dipake buat panas-panasan, olahraga, acara outdoor.",
+"id": "Ini menurutku cocok banget dipake buat panas-panasan, olahraga, acara outdoor."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 82.5,
+"end": 86.28,
+"text": "Dan ini menurutku adalah parfum yang tipikal kalau kena keringat itu tambah enak lagi.",
+"id": "Dan ini menurutku adalah parfum yang tipikal kalau kena keringat itu tambah enak lagi."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 86.54,
+"end": 89.14,
+"text": "Ini parfum yang susah salah kalau kalian beli ya guys.",
+"id": "Ini parfum yang susah salah kalau kalian beli ya guys."
+},
+{
+"group": "KOL",
+"key": "KOL-02",
+"talent": "KOL2",
+"start": 89.32,
+"end": 89.92,
+"text": "Gas ya menurutku.",
+"id": "Gas ya menurutku."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 90.53,
+"end": 96.71,
+"text": "Jangan pernah beli parfum under 200 ribuan, karena mungkin udah ampas bau nya norak.",
+"id": "Jangan pernah beli parfum under 200 ribuan, karena mungkin udah ampas bau nya norak."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 97.67,
+"end": 100.75,
+"text": "Itu adalah mindset gue sebelum ketemu Coolman.",
+"id": "Itu adalah mindset gue sebelum ketemu Coolman."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 101.27,
+"end": 107.01,
+"text": "Jujur parfum ini membuka knowledge gue soal parfum under 200 ribuan yang harganya terjangkau.",
+"id": "Jujur parfum ini membuka knowledge gue soal parfum under 200 ribuan yang harganya terjangkau."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 107.53,
+"end": 107.99,
+"text": "Asik.",
+"id": "Asik."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 108.17,
+"end": 111.81,
+"text": "Karena kalian sering gak sih ketemu parfum under 200 ribuan,",
+"id": "Karena kalian sering gak sih ketemu parfum under 200 ribuan,"
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 112.25,
+"end": 115.29,
+"text": "bau nya tuh mungkin norak, pakainya harus darder doh.",
+"id": "bau nya tuh mungkin norak, pakainya harus darder doh."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 116.97,
+"end": 118.47,
+"text": "Gitu, iya kan?",
+"id": "Gitu, iya kan?"
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 118.47,
+"end": 124.55,
+"text": "Nah, sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya.",
+"id": "Nah, sedangkan Coolman ini ternyata setelah gue pake oke juga loh, liat nih semprotannya."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 130.17,
+"end": 131.27,
+"text": "Tuh, cakep kan?",
+"id": "Tuh, cakep kan?"
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 131.45,
+"end": 135.19,
+"text": "Wanginya tuh citrus, tapi ada Hint Mask and Sandalwood.",
+"id": "Wanginya tuh citrus, tapi ada Hint Mask and Sandalwood."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 135.51,
+"end": 139.05,
+"text": "Gue udah sering pake ini untuk jogging, gue habis jogging, habis basketan juga.",
+"id": "Gue udah sering pake ini untuk jogging, gue habis jogging, habis basketan juga."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 139.35,
+"end": 142.51,
+"text": "Parfum ini tuh bikin badan gue jadi seger dan nggak bau kecut.",
+"id": "Parfum ini tuh bikin badan gue jadi seger dan nggak bau kecut."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 143.37,
+"end": 144.73,
+"text": "Very, very worth it.",
+"id": "Very, very worth it."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 144.89,
+"end": 147.83,
+"text": "Menurut gue dengan harga segini, kalian harus coba sih.",
+"id": "Menurut gue dengan harga segini, kalian harus coba sih."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 147.99,
+"end": 149.63,
+"text": "Renza Coolman sekarang.",
+"id": "Renza Coolman sekarang."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 151.17,
+"end": 157.47,
+"text": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang kalian coba.",
+"id": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang kalian coba."
+},
+{
+"group": "KOL",
+"key": "KOL-03",
+"talent": "KOL3",
+"start": 157.79,
+"end": 162.89,
+"text": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang coba sekarang.",
+"id": "Menurut gue dengan harga segini kalian harus coba si Renza Kulmen sekarang coba sekarang."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 165.37,
+"end": 169.95,
+"text": "Gue mau siap-siap main basket, tapi sebelumnya gue mau pake parfum pelet dulu",
+"id": "Gue mau siap-siap main basket, tapi sebelumnya gue mau pake parfum pelet dulu"
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 169.95,
+"end": 170.47,
+"text": "nih.",
+"id": "nih."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 170.65,
+"end": 171.91,
+"text": "Renza Kuhlman.",
+"id": "Renza Kuhlman."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 172.19,
+"end": 174.53,
+"text": "Udah setengah sering banget gue pake sebelum main basket.",
+"id": "Udah setengah sering banget gue pake sebelum main basket."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 174.99,
+"end": 176.41,
+"text": "Gue mau pake tipis aja hari ini.",
+"id": "Gue mau pake tipis aja hari ini."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 176.61,
+"end": 177.83,
+"text": "Dikit aja, oke?",
+"id": "Dikit aja, oke?"
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 180.33,
+"end": 181.47,
+"text": "Oke, siap-siap ya guys.",
+"id": "Oke, siap-siap ya guys."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 181.77,
+"end": 183.57,
+"text": "Dikit aja gue pakenya mah.",
+"id": "Dikit aja gue pakenya mah."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 219.36,
+"end": 219.66,
+"text": "Dah!",
+"id": "Dah!"
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 220.76,
+"end": 221.24,
+"text": "Haaaaaa!",
+"id": "Haaaaaa!"
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 222.0,
+"end": 222.48,
+"text": "Haaaaaa!",
+"id": "Haaaaaa!"
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 224.77,
+"end": 225.99,
+"text": "Udah siap dibungkus gue.",
+"id": "Udah siap dibungkus gue."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 226.51,
+"end": 228.05,
+"text": "Maksudnya udah siap main basket.",
+"id": "Maksudnya udah siap main basket."
+},
+{
+"group": "KOL",
+"key": "KOL-04",
+"talent": "KOL4",
+"start": 228.15,
+"end": 228.79,
+"text": "Let's go!",
+"id": "Let's go!"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 237.07,
+"end": 239.53,
+"text": "Cuy lu pernah ga baru mulai olahraga terus ketika mikir,",
+"id": "Cuy lu pernah ga baru mulai olahraga terus ketika mikir,"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 239.65,
+"end": 241.21,
+"text": "aduh, gue udah pake parfum apa belum ya?",
+"id": "aduh, gue udah pake parfum apa belum ya?"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 241.39,
+"end": 244.29,
+"text": "Gue sering banget lagi kayak gitu, bukan karena ga pake tapi ya ilang aja",
+"id": "Gue sering banget lagi kayak gitu, bukan karena ga pake tapi ya ilang aja"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 244.29,
+"end": 244.59,
+"text": "gitu.",
+"id": "gitu."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 244.79,
+"end": 247.87,
+"text": "Apalagi kalo aktivitasnya outdoor, ya gerak, ya keringetan.",
+"id": "Apalagi kalo aktivitasnya outdoor, ya gerak, ya keringetan."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 248.09,
+"end": 251.21,
+"text": "Nah, gue baru nemuin satu parfum dan ini proyeksinya gila-gilaan sih.",
+"id": "Nah, gue baru nemuin satu parfum dan ini proyeksinya gila-gilaan sih."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 251.35,
+"end": 252.61,
+"text": "Gue pake Renza Variant Coolman.",
+"id": "Gue pake Renza Variant Coolman."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 252.85,
+"end": 254.99,
+"text": "Begitu spray, wanginya tuh fresh kayak abis mandi,",
+"id": "Begitu spray, wanginya tuh fresh kayak abis mandi,"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 255.07,
+"end": 257.49,
+"text": "terus lama-lama jadi sedikit warm yang maskulin gitu.",
+"id": "terus lama-lama jadi sedikit warm yang maskulin gitu."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 257.67,
+"end": 259.35,
+"text": "Gue pernah sih nyoba beberapa parfum sih terus,",
+"id": "Gue pernah sih nyoba beberapa parfum sih terus,"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 259.41,
+"end": 262.93,
+"text": "tapi wanginya tuh nyegak dan terlalu tajam, jadi bikin ga nyaman gitu loh.",
+"id": "tapi wanginya tuh nyegak dan terlalu tajam, jadi bikin ga nyaman gitu loh."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 263.15,
+"end": 266.39,
+"text": "And luckily I found this perfume, which is exactly what I was looking for.",
+"id": "And luckily I found this perfume, which is exactly what I was looking for."
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 266.39,
+"end": 269.03,
+"text": "Ada wangi sitrusnya tapi aman banget waktu dipake",
+"id": "Ada wangi sitrusnya tapi aman banget waktu dipake"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 269.03,
+"end": 271.89,
+"text": "Projection nya tuh gila, kecium 2-3 meter",
+"id": "Projection nya tuh gila, kecium 2-3 meter"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 271.89,
+"end": 274.15,
+"text": "Parfum ini tuh literal ini ninggalin jejak pas lu lewat",
+"id": "Parfum ini tuh literal ini ninggalin jejak pas lu lewat"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 274.15,
+"end": 275.87,
+"text": "Makanya cocok banget kalo dipake olahraga",
+"id": "Makanya cocok banget kalo dipake olahraga"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 275.87,
+"end": 278.31,
+"text": "Dan longevity nya tuh tahan sampe dengan 7 jam",
+"id": "Dan longevity nya tuh tahan sampe dengan 7 jam"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 278.31,
+"end": 281.43,
+"text": "Oke, so ini satu rekomendasi parfum lagi dari gue yang wajib lo punya",
+"id": "Oke, so ini satu rekomendasi parfum lagi dari gue yang wajib lo punya"
+},
+{
+"group": "KOL",
+"key": "KOL-05",
+"talent": "KOL5",
+"start": 281.43,
+"end": 282.59,
+"text": "Renza Coolman",
+"id": "Renza Coolman"
+}
+]
