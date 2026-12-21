@@ -1,0 +1,174 @@
+name: Cool Parfum Rhenza - subtitle + montage
+
+on:
+  workflow_dispatch:
+    inputs:
+      INTERVIEW_FOLDER_ID:
+        description: "ID folder Drive interview (berisi subfolder Q1..Q10)"
+        type: string
+        default: "1Jubs7R3e3C3henDGYbwrGmnUvWV1KUMN"
+      KOL_IDS:
+        description: "ID file Drive KOL, dipisah koma (urutan = KOL1..)"
+        type: string
+        default: "1Vx5Rnv4GNsnmXQOXuMMf3TtEEeCqr9EO,1y-MNZhj4LYabtNTaFq43UG1XoutU5IZm,1QAvZ_HdMp3KtyGLx1N2PZR2NSUy8jfCo,1v9REEcen8dqgqwsZnMmuJkdjh1thKsK7,1Khn8zO13US0SpSBklp3OhxPs7TQeeAek"
+      INTERVIEW_LANG:
+        description: "Bahasa ucapan interview (en = subtitle Inggris + terjemahan Indonesia)"
+        type: choice
+        options: [en, auto, id]
+        default: en
+      WHISPER_MODEL:
+        description: "Model faster-whisper"
+        type: choice
+        options: [medium, small, large-v3]
+        default: medium
+      OUT_NAME:
+        description: "Nama folder hasil di dalam folder Drive output"
+        type: string
+        default: "Cool Parfum Rhenza - subtitle montage"
+      TEST_LIMIT:
+        description: "Uji coba: hanya N klip pertama + semua KOL (0 = semua)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cool
+  cancel-in-progress: false
+
+env:
+  NORM_W: "720"
+  NORM_H: "1280"
+  NORM_CRF: "26"
+  NORM_ABR: "128k"
+
+jobs:
+  list:
+    name: 1. Daftar klip
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang rclone
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+      - id: m
+        name: Buat matrix
+        run: |
+          rclone lsjson -R --hash --files-only gdrive: --drive-root-folder-id "${{ inputs.INTERVIEW_FOLDER_ID }}" > ls.json
+          python scripts/cool/make_matrix.py --lsjson ls.json --kol "${{ inputs.KOL_IDS }}" > matrix.json
+          n="${{ inputs.TEST_LIMIT }}"
+          if [ "$n" != "0" ]; then
+            jq --argjson n "$n" '[.[] | select(.group != "KOL")][:$n] + [.[] | select(.group == "KOL")]' matrix.json > m2.json && mv m2.json matrix.json
+          fi
+          jq -r '.[] | "\(.key)\t\(.talent)\t\(.name)"' matrix.json
+          echo "matrix=$(jq -c . matrix.json)" >> "$GITHUB_OUTPUT"
+
+  clip:
+    name: 2. ${{ matrix.c.key }} ${{ matrix.c.label }}
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        c: ${{ fromJson(needs.list.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/pip
+          key: cool-models-${{ inputs.WHISPER_MODEL }}-v1
+      - name: Pasang alat
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install --quiet "faster-whisper>=1.1,<2" transformers sentencepiece sacremoses
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+      - name: Unduh klip
+        run: |
+          mkdir -p src
+          rclone backend copyid gdrive: "${{ matrix.c.id }}" src/input.bin
+          ls -la src
+          ffprobe -v error -show_entries stream=codec_name,width,height,color_transfer:format=duration -of compact src/input.bin
+      - name: Subtitle (whisper + terjemahan)
+        env:
+          WHISPER_MODEL: ${{ inputs.WHISPER_MODEL }}
+        run: |
+          ffmpeg -v error -y -i src/input.bin -vn -ac 1 -ar 16000 src/audio.wav
+          lang="${{ inputs.INTERVIEW_LANG }}"
+          [ "${{ matrix.c.group }}" = "KOL" ] && lang=id
+          python scripts/cool/subtitle.py --src src/audio.wav --key "${{ matrix.c.key }}" --lang "$lang" --out-dir out
+      - name: Video 720p + subtitle terbakar
+        env:
+          META: ${{ toJson(matrix.c) }}
+          NORM_PRESCALE: "1"
+        run: |
+          cp "out/${{ matrix.c.key }}.ass" sub.ass
+          BURN_ASS=sub.ass bash scripts/normalize.sh clip src/input.bin "out/${{ matrix.c.key }}.mp4" blur
+          rm -f out/*.orient
+          printf '%s' "$META" > out/meta.json
+          ffmpeg -v error -y -ss 3 -i "out/${{ matrix.c.key }}.mp4" -frames:v 1 out/preview.jpg || true
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cool-${{ matrix.c.key }}
+          path: out/
+          retention-days: 3
+
+  assemble:
+    name: 3. Montage + upload
+    needs: clip
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pasang alat
+        env:
+          RCLONE_CONFIG_CONTENT: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install --quiet pillow
+          curl -fsSL https://rclone.org/install.sh | sudo bash > /dev/null
+          mkdir -p ~/.config/rclone
+          printf '%s\n' "$RCLONE_CONFIG_CONTENT" > ~/.config/rclone/rclone.conf
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cool-*
+          path: clips
+      - name: Montage
+        run: python scripts/cool/assemble.py --in-dir clips --final final --repo-out output/cool
+      - name: Upload ke Drive
+        run: |
+          du -sh final/*
+          rclone copy final "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ vars.DRIVE_OUTPUT_FOLDER_ID }}" \
+            --transfers 4 --drive-chunk-size 64M --stats 30s --stats-one-line
+          rclone lsjson -R --files-only "gdrive:${{ inputs.OUT_NAME }}" --drive-root-folder-id "${{ vars.DRIVE_OUTPUT_FOLDER_ID }}" \
+            | jq -r '.[] | "\(.Path)\t\(.ID)\t\(.Size)"' > output/cool/drive_files.tsv
+          cat output/cool/drive_files.tsv
+      - name: Commit hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/cool
+          git commit -m "Cool Parfum: subtitle + montage" || echo "tidak ada perubahan"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

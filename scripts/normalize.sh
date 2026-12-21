@@ -11,15 +11,15 @@
 #          dengan klip, sehingga semua file bisa di-concat dengan `-c copy`).
 set -euo pipefail
 
-W=1080; H=1920; FPS=30
+W="${NORM_W:-1080}"; H="${NORM_H:-1920}"; FPS=30
 FONT_BOLD="${FONT_BOLD:-/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf}"
 FONT_REG="${FONT_REG:-/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf}"
 
 # Parameter encode yang WAJIB sama di semua file agar concat -c copy aman.
-VENC=(-c:v libx264 -preset veryfast -crf 23 -profile:v high -level:v 4.1
+VENC=(-c:v libx264 -preset veryfast -crf "${NORM_CRF:-23}" -profile:v high -level:v 4.1
       -pix_fmt yuv420p -r "$FPS" -g 60 -keyint_min 30 -sc_threshold 0
       -video_track_timescale 30000)
-AENC=(-c:a aac -b:a 160k -ar 48000 -ac 2)
+AENC=(-c:a aac -b:a "${NORM_ABR:-160k}" -ar 48000 -ac 2)
 FFLOG=(-hide_banner -loglevel error -stats_period 10 -stats -y)
 
 log() { printf '[normalize %s] %s\n' "$(date +%H:%M:%S)" "$*"; }
@@ -59,7 +59,10 @@ clip)
     tm="zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,"
   fi
 
-  tail_f="setsar=1,fps=${FPS},format=yuv420p"
+  # BURN_ASS (opsional): file .ass yang dibakar ke video setelah scale/pad
+  # NORM_PRESCALE=1: kecilkan dulu ke tinggi target sebelum tonemap (jauh lebih cepat untuk 4K)
+  if [[ "${NORM_PRESCALE:-0}" == "1" ]]; then tm="scale=-2:'min(ih,${H})':flags=bicubic,${tm}"; fi
+  tail_f="${BURN_ASS:+subtitles=${BURN_ASS},}setsar=1,fps=${FPS},format=yuv420p"
   if [[ "$pad_mode" == "black" || "$same_ar" == "1" ]]; then
     vf="[0:v]${tm}scale=${W}:${H}:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=${W}:${H}:(ow-iw)/2:(oh-ih)/2:color=black,${tail_f}[v]"
   else
@@ -73,7 +76,7 @@ clip)
     inputs=(-i "$in" -f lavfi -i "anullsrc=r=48000:cl=stereo"); af="[1:a]anull[a]"
   fi
 
-  log "clip  : $(basename "$in")  ${w}x${h} rot=${rot} -> ${orient}, trc=${trc:-?}, audio=$([[ -n "$has_audio" ]] && echo ya || echo tidak), pad=${pad_mode}${tm:+, HDR->SDR}"
+  log "clip  : $(basename "$in")  ${w}x${h} rot=${rot} -> ${orient}, trc=${trc:-?}, audio=$([[ -n "$has_audio" ]] && echo ya || echo tidak), pad=${pad_mode}$([[ "$trc" == "arib-std-b67" || "$trc" == "smpte2084" ]] && echo ", HDR->SDR")"
   t0=$(date +%s)
   run() {
     ffmpeg "${FFLOG[@]}" "${inputs[@]}" -filter_complex "$1;$af" \
@@ -97,8 +100,9 @@ card)
   tmp=$(mktemp -d)
   printf '#%s' "$no" > "$tmp/no.txt"
   printf '%s' "$name" > "$tmp/name.txt"
-  vf="drawtext=fontfile=${FONT_BOLD}:textfile=${tmp}/no.txt:fontcolor=white:fontsize=160:x=(w-text_w)/2:y=(h/2)-text_h-20,"
-  vf+="drawtext=fontfile=${FONT_REG}:textfile=${tmp}/name.txt:fontcolor=white@0.9:fontsize=64:x=(w-text_w)/2:y=(h/2)+40,"
+  fs1=$(( W * 160 / 1080 )); fs2=$(( W * 64 / 1080 ))
+  vf="drawtext=fontfile=${FONT_BOLD}:textfile=${tmp}/no.txt:fontcolor=white:fontsize=${fs1}:x=(w-text_w)/2:y=(h/2)-text_h-20,"
+  vf+="drawtext=fontfile=${FONT_REG}:textfile=${tmp}/name.txt:fontcolor=white@0.9:fontsize=${fs2}:x=(w-text_w)/2:y=(h/2)+40,"
   vf+="setsar=1,format=yuv420p"
   ffmpeg "${FFLOG[@]}" -f lavfi -i "color=c=black:s=${W}x${H}:r=${FPS}:d=${dur}" \
     -f lavfi -i "anullsrc=r=48000:cl=stereo" -t "$dur" \
