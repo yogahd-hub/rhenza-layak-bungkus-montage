@@ -1,0 +1,5 @@
+# MASTER 002 - aksi saja, <30 detik (Julia + Angelika + KOL5)
+Q10_Hug_or_slap 124.0 134.3            # Julia: cowok semprot -> buka tangan -> Julia memeluk
+Q05_Find_indonesian_attractive 14.5 21.5 # Angelika: mendekat mencium -> "Oh you know, wait... it smells so good"
+KOL 269.1 274.1                        # KOL5: projection 2-3 meter, ninggalin jejak
+KOL 278.3 282.6                        # KOL5: CTA "wajib lo punya, Renza Coolman"
