@@ -1,0 +1,4 @@
+# MASTER 001 v6 - aksi saja, <30 detik
+Q10_Hug_or_slap 46.0 56.0       # Dress coklat: semprot -> cium -> "I'll hug you for that" -> peluk
+Q03_Date_indonesian 134.5 145.0 # Caro: mendekat -> cium dada -> "fresh out the shower vibes, very clean, very minty"
+KOL 42.6 49.3                   # KOL1: kena keringat tambah enak + CTA
