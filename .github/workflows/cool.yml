@@ -29,6 +29,11 @@ on:
         description: "Subfolder hasil = nama varian produk"
         type: string
         default: "Cool"
+      BURN_SUBS:
+        description: "Bakar subtitle ke video? (false = video bersih, SRT tetap dibuat)"
+        type: choice
+        options: ["false", "true"]
+        default: "false"
       TEST_LIMIT:
         description: "Uji coba: hanya N klip pertama + semua KOL (0 = semua)"
         type: string
@@ -120,13 +125,17 @@ jobs:
           lang="${{ inputs.INTERVIEW_LANG }}"
           [ "${{ matrix.c.group }}" = "KOL" ] && lang=id
           python scripts/cool/subtitle.py --src src/audio.wav --key "${{ matrix.c.key }}" --lang "$lang" --out-dir out
-      - name: Video 720p + subtitle terbakar
+      - name: Video 720p
         env:
           META: ${{ toJson(matrix.c) }}
           NORM_PRESCALE: "1"
         run: |
-          cp "out/${{ matrix.c.key }}.ass" sub.ass
-          BURN_ASS=sub.ass bash scripts/normalize.sh clip src/input.bin "out/${{ matrix.c.key }}.mp4" blur
+          if [ "${{ inputs.BURN_SUBS }}" = "true" ]; then
+            cp "out/${{ matrix.c.key }}.ass" sub.ass
+            BURN_ASS=sub.ass bash scripts/normalize.sh clip src/input.bin "out/${{ matrix.c.key }}.mp4" blur
+          else
+            bash scripts/normalize.sh clip src/input.bin "out/${{ matrix.c.key }}.mp4" blur
+          fi
           rm -f out/*.orient
           printf '%s' "$META" > out/meta.json
           ffmpeg -v error -y -ss 3 -i "out/${{ matrix.c.key }}.mp4" -frames:v 1 out/preview.jpg || true
